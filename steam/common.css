@@ -1,0 +1,264 @@
+/* Shared color rules. Deliberately limited to color-bearing properties. */
+
+:root {
+  --SystemAccentColor: var(--moonlight-action) !important;
+  --SystemAccentColorLight1: var(--moonlight-accent) !important;
+  --SystemAccentColorLight2: var(--moonlight-link) !important;
+  --SystemAccentColorLight3: var(--moonlight-link-hover) !important;
+  --SystemAccentColorDark1: var(--moonlight-info-surface) !important;
+  --SystemAccentColorDark2: var(--moonlight-action) !important;
+  --SystemAccentColorDark3: var(--moonlight-bg-elevated) !important;
+  --color-text-light-subtitle: var(--moonlight-fg-muted) !important;
+}
+
+:where(body) {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+:where(body *) {
+  border-color: var(--moonlight-border) !important;
+  outline-color: var(--moonlight-accent) !important;
+  text-decoration-color: currentColor !important;
+}
+
+:where(body svg[class*="SVGIcon_"], body [role="button"] svg, body button svg) {
+  fill: currentColor !important;
+}
+
+::selection {
+  background-color: var(--moonlight-selection) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--moonlight-bg-primary) !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--moonlight-scrollbar) !important;
+  border-color: transparent !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--moonlight-fg-low) !important;
+}
+
+a,
+.LinkButton,
+.DialogBody a {
+  color: var(--moonlight-link) !important;
+}
+
+a:hover,
+.LinkButton:hover,
+.DialogBody a:hover {
+  color: var(--moonlight-link-hover) !important;
+}
+
+:focus-visible {
+  outline-color: var(--moonlight-accent) !important;
+}
+
+.FullModalOverlay,
+.ModalOverlayBackground {
+  background-color: var(--moonlight-overlay) !important;
+}
+
+.DialogContent,
+.DialogContentTransition {
+  background-color: var(--moonlight-bg-primary) !important;
+  background-image: linear-gradient(var(--moonlight-bg-primary), var(--moonlight-bg-primary)) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.DialogHeader,
+.DialogSubHeader,
+.SettingsDialogSubHeader,
+.DialogLabelStrong .DialogLabel,
+.DialogLabel.DialogLabelStrong {
+  color: var(--moonlight-fg-bright) !important;
+}
+
+.DialogBodyText,
+.DialogLabel,
+.DialogToggle_Description,
+.DialogHeaderSubtitle,
+.DialogLabelExplainer {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+.DialogHighlight,
+.DialogDropDown_Arrow,
+.DialogDropDown_Arrow svg {
+  color: var(--moonlight-accent) !important;
+  fill: var(--moonlight-accent) !important;
+}
+
+.DialogTextInputBase,
+._DialogInputContainer,
+.DialogInput,
+input,
+textarea,
+select {
+  background-color: var(--moonlight-bg-dark) !important;
+  border-color: var(--moonlight-border) !important;
+  caret-color: var(--moonlight-accent) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.DialogTextInputBase::placeholder,
+.DialogInput::placeholder,
+input::placeholder,
+textarea::placeholder {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+.DialogTextInputBase:hover,
+.DialogTextInputBase:focus,
+.DialogTextInputBase:focus-within,
+._DialogInputContainer:hover,
+._DialogInputContainer:focus-within,
+input:hover,
+input:focus,
+textarea:hover,
+textarea:focus,
+select:hover,
+select:focus {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-accent) !important;
+}
+
+button.DialogButton,
+.DialogButton,
+[class*="button_Button_"]:not([class*="button_Primary_"]) {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+button.DialogButton:hover,
+.DialogButton:hover,
+[class*="button_Button_"]:not([class*="button_Primary_"]):hover {
+  background-color: var(--moonlight-fg-low) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+button.DialogButton.Primary,
+.DialogButton.Primary,
+[class*="button_Primary_"] {
+  background-color: var(--moonlight-action) !important;
+  background-image: linear-gradient(to right, var(--moonlight-action), var(--moonlight-action-hover)) !important;
+  border-color: var(--moonlight-action) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+button.DialogButton.Primary:hover,
+.DialogButton.Primary:hover,
+[class*="button_Primary_"]:hover {
+  background-color: var(--moonlight-action-hover) !important;
+  background-image: linear-gradient(to right, var(--moonlight-action-hover), var(--moonlight-accent)) !important;
+  border-color: var(--moonlight-accent) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+button.DialogButton.GreenPlay,
+.DialogButton.GreenPlay,
+[class*="appactionbutton_Green_"] {
+  background-color: var(--moonlight-success) !important;
+  background-image: linear-gradient(to right, var(--moonlight-success), var(--moonlight-ingame)) !important;
+  color: var(--moonlight-bg-deepest) !important;
+}
+
+button.DialogButton:disabled,
+.DialogButton.Disabled,
+.DialogButton:disabled,
+[class*="button_Disabled_"] {
+  background-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-low) !important;
+}
+
+.DialogCheckbox,
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--moonlight-action) !important;
+  background-color: var(--moonlight-bg-deepest) !important;
+  border-color: var(--moonlight-border) !important;
+}
+
+.DialogCheckbox.Active,
+.DialogCheckbox:checked,
+input[type="checkbox"]:checked,
+input[type="radio"]:checked {
+  accent-color: var(--moonlight-accent) !important;
+  background-color: var(--moonlight-action) !important;
+  border-color: var(--moonlight-accent) !important;
+}
+
+.DialogToggleField_Control,
+.DialogSlider_Slider,
+.DialogProgressBar_ProgressBarContainer {
+  background-color: var(--moonlight-bg-deepest) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+.DialogToggleField_Option.Active,
+.DialogSlider_Value,
+.DialogProgressBar_Value {
+  background-color: var(--moonlight-action) !important;
+  background-image: linear-gradient(to right, var(--moonlight-action), var(--moonlight-accent)) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+[class*="contextmenu_contextMenu_"],
+.DesktopUI [class*="contextmenu_contextMenu_"],
+.friendsui-container [class*="contextmenu_contextMenu_"] {
+  background-color: var(--moonlight-bg-dark) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+[class*="contextmenu_contextMenuItem_"] {
+  color: var(--moonlight-fg-primary) !important;
+}
+
+[class*="contextmenu_contextMenuItem_"]:hover,
+[class*="contextmenu_contextMenuItem_"][class*="Focused_"] {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+.title-area,
+.title-area .title-area-highlight,
+.title-area .title-area-children {
+  background-color: var(--moonlight-bg-secondary) !important;
+}
+
+.title-area .title-area-icon {
+  color: var(--moonlight-fg-muted) !important;
+}
+
+.title-area .title-area-icon:hover {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+.title-area .title-area-icon .SVGIcon_Button,
+.title-area .title-area-icon .SVGIcon_Button * {
+  fill: currentColor !important;
+  stroke: currentColor !important;
+}
+
+.title-area .title-area-icon.closeButton:hover {
+  background-color: var(--moonlight-error) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+[class*="tooltip_ToolTipCustom_"],
+[class*="tooltip_TextToolTip_"],
+.tool-tip-source {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}

@@ -1,0 +1,5 @@
+*.mp4
+
+# Local experimental GTK rewrite; the published port is catppuccin-moonlight.
+/gtk/Moonlight/
+/gtk/tools/

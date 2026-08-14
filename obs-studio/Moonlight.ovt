@@ -1,0 +1,32 @@
+@OBSThemeMeta {
+  name: "Moonlight";
+  id: "com.austin.moonlight";
+  extends: "com.obsproject.Yami";
+}   
+
+@OBSThemeVars {
+
+    --green2: #7af8ca;
+    --yellow2: #ffc777;
+    --red2: #ff5370;
+
+    --bg_window: #1e2030;
+    --bg_base: #222436;
+    --bg_preview: #2f334d;
+
+    --primary: #7cafff;
+    --primary_light: #7cafff;
+    --primary_lighter: #7cafff;
+    --primary_dark: #3b63cf;
+    --primary_darker: #3b63cf;
+
+    --warning: #ffc777;
+    --danger: #ff5370;
+
+    --text: #c8d3f5;
+    --text_light: #d5def8;
+    --text_muted: #c8d3f5;
+
+    --text_disabled: #444a73;
+    --text_inactive: #828bb8;
+}

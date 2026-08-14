@@ -1,0 +1,40 @@
+.theme-dark {
+	--color-base-10: #1e2030;
+	--color-base-40: #7cafff;
+
+	--background-primary: #222436;
+	--background-secondary: #1e2030;
+	--ribbon-background: #191a2a;
+	--color-red:	#ff5370;
+	--color-orange:	#ff966c;
+	--color-yellow:	#ffc777;
+	--color-green:	#7af8ca;
+	--color-cyan:	#78dbff;
+	--color-blue:	#3b63cf;
+	--color-purple:	#af9fff;
+	--color-pink:	#fca7ea;
+
+	--background-secondary-alt: #191a2a;
+	--background-modifier-hover: #32364e;
+	--background-modifier-active-hover: #ff5370;
+	--background-modifier-border: #191a2a;
+	--background-modifier-border-hover: #191a2a;
+	--background-modifier-border-focus: #7cafff;
+
+	--background-modifier-message: #191a2a;
+	--background-modifier-form-field: #191a2a;
+
+	--interactive-normal: #191a2a;
+	--interactive-hover: #222436;
+	--interactive-accent: #7cafff;
+	--interactive-accent-hover: #7cafff;
+
+	--text-normal: #c8d3f5;
+	--text-muted: #a9b8e8;
+	--text-faint: #444a73;
+	--text-accent: #7cafff;
+	--text-selection: #444a73;
+	--text-highlight-bg: #444a73;
+
+	--caret-color: #7cafff;
+}

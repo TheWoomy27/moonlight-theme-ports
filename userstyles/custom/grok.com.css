@@ -1,0 +1,61 @@
+* {
+    color: #C8D3F5 !important;
+}
+
+.\@sm\:p-4,
+.z-40,
+.scrollbar-gutter-stable,
+.pt-20 {
+    background: #1c1f33;
+}
+
+.mt-auto,
+.pb-1,
+.h-header-height,
+.min-h-0 {
+    background: #191b2d !important;
+}
+
+.lucide-chevrons-right,
+.relative:nth-child(5) .peer\/menu-button,
+.relative:nth-child(6) svg {
+    color: #828BB8;
+}
+
+.px-\[7px\],
+.border-2,
+.action-buttons .opacity-0>.flex,
+.not-prose .shiki>.shiki,
+.not-prose .border>.flex,
+.group\/menu-item>.justify-start {
+    background: #151627 !important;
+}
+
+.bg-button-ghost-hover {
+    background: #32364e;
+}
+
+.border-border-l2:nth-child(1),
+.inline-flex,
+#radix-_r_f7_ {
+    color: #C8D3F5;
+    background: #191b2d;
+    border: 1px solid #151627;
+}
+
+.relative>.break-words,
+.marker\:text-secondary>.break-words {
+    color: #C8D3F5;
+}
+
+.text-xl,
+.last\:mb-0>.font-semibold,
+.marker\:text-secondary>.break-words>.font-semibold {
+    color: #D5DEF8;
+}
+
+.marker\:text-secondary>.break-words>.text-sm,
+.last\:mb-0>.text-sm {
+    color: #7cafff;
+    background: #444A73;
+}

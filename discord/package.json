@@ -1,0 +1,9 @@
+{
+  "name": "moonlight-vesktop-theme",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node scripts/validate-theme.mjs"
+  }
+}
+

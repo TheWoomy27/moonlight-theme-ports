@@ -1,0 +1,275 @@
+@import url("common.css");
+
+:where(body *) {
+  border-color: var(--moonlight-border) !important;
+}
+
+:where(body p, body span, body label, body li, body td, body th, body dd, body dt) {
+  color: inherit !important;
+}
+
+:root {
+  --gpSystemLightestGrey: var(--moonlight-fg-bright) !important;
+  --gpSystemLighterGrey: var(--moonlight-fg-primary) !important;
+  --gpSystemLightGrey: var(--moonlight-fg-muted) !important;
+  --gpSystemGrey: var(--moonlight-fg-inactive) !important;
+  --gpSystemDarkGrey: var(--moonlight-bg-elevated) !important;
+  --gpSystemDarkerGrey: var(--moonlight-bg-dark) !important;
+  --gpSystemDarkestGrey: var(--moonlight-bg-deepest) !important;
+  --gpStoreDarkestGrey: var(--moonlight-bg-deepest) !important;
+  --gpStoreDarkerGrey: var(--moonlight-bg-deepest) !important;
+  --gpStoreDarkGrey: var(--moonlight-bg-dark) !important;
+  --gpStoreLightGrey: var(--moonlight-bg-secondary) !important;
+  --gpStoreLighterGrey: var(--moonlight-bg-elevated) !important;
+  --gpStoreLightestGrey: var(--moonlight-fg-inactive) !important;
+  --gpStoreGrey: var(--moonlight-fg-low) !important;
+  --gpGradient-StoreBackground: linear-gradient(var(--moonlight-bg-primary), var(--moonlight-bg-dark)) !important;
+  --gpGradient-LibraryBackground: radial-gradient(var(--moonlight-bg-primary), var(--moonlight-bg-deepest)) !important;
+  --gpColor-Blue: var(--moonlight-action) !important;
+  --gpColor-BlueHi: var(--moonlight-action-hover) !important;
+  --gpColor-LightBlue: var(--moonlight-link) !important;
+  --gpColor-ChalkyBlue: var(--moonlight-accent) !important;
+  --gpColor-DustyBlue: var(--moonlight-info-surface) !important;
+  --gpColor-Green: var(--moonlight-success) !important;
+  --gpColor-GreenHi: var(--moonlight-ingame) !important;
+  --gpColor-Orange: var(--moonlight-orange) !important;
+  --gpColor-Red: var(--moonlight-error-surface) !important;
+  --gpColor-RedHi: var(--moonlight-error) !important;
+  --gpColor-Yellow: var(--moonlight-warning) !important;
+  --gpBackground-LightSofter: color-mix(in srgb, var(--moonlight-accent) 14%, transparent) !important;
+  --gpBackground-LightSoft: color-mix(in srgb, var(--moonlight-accent) 32%, transparent) !important;
+  --gpBackground-LightMedium: color-mix(in srgb, var(--moonlight-accent) 44%, transparent) !important;
+  --gpBackground-LightHard: color-mix(in srgb, var(--moonlight-accent) 58%, transparent) !important;
+  --gpBackground-LightHarder: color-mix(in srgb, var(--moonlight-accent) 72%, transparent) !important;
+  --gpBackground-DarkSofter: color-mix(in srgb, var(--moonlight-bg-deepest) 20%, transparent) !important;
+  --gpBackground-DarkSoft: color-mix(in srgb, var(--moonlight-bg-deepest) 40%, transparent) !important;
+  --gpBackground-DarkMedium: color-mix(in srgb, var(--moonlight-bg-deepest) 60%, transparent) !important;
+  --gpBackground-DarkHard: color-mix(in srgb, var(--moonlight-bg-deepest) 80%, transparent) !important;
+  --gpBackground-Neutral-LightSofter: color-mix(in srgb, var(--moonlight-fg-primary) 10%, transparent) !important;
+  --gpBackground-Neutral-LightSoft: color-mix(in srgb, var(--moonlight-fg-primary) 20%, transparent) !important;
+  --gpBackground-Neutral-LightMedium: color-mix(in srgb, var(--moonlight-fg-primary) 30%, transparent) !important;
+  --gpBackground-Neutral-LightHard: color-mix(in srgb, var(--moonlight-fg-primary) 40%, transparent) !important;
+  --gpBackground-Neutral-LightHarder: color-mix(in srgb, var(--moonlight-fg-primary) 50%, transparent) !important;
+}
+
+html,
+body,
+body.v6,
+.responsive_page_frame,
+.responsive_page_content,
+.responsive_page_template_content,
+#responsive_page_template_content {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+#global_header,
+.global_header,
+.responsive_header,
+.store_header,
+.store_nav,
+.store_nav_bg,
+.store_nav_area,
+.profile_header_bg,
+.profile_header_bg_texture {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-muted) !important;
+}
+
+#global_header a,
+.global_header a,
+.responsive_header a,
+.store_header a,
+.store_nav a {
+  color: var(--moonlight-fg-muted) !important;
+}
+
+#global_header a:hover,
+.global_header a:hover,
+.responsive_header a:hover,
+.store_header a:hover,
+.store_nav a:hover,
+.store_nav .tab.focus {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+.page_content,
+.home_page_body_ctn,
+.home_page_content,
+.store_page_background,
+.game_page_background,
+.game_background_glow,
+.game_area_purchase_game,
+.game_area_purchase_game_wrapper,
+.game_area_description,
+.glance_ctn,
+.queue_ctn,
+.recommendation,
+.sale_page_background,
+.browse_ctn_background,
+.profile_content,
+.profile_page,
+.profile_customization_area,
+.profile_comment_area,
+.community_home_tabs,
+.workshop_home_content,
+.workshopBrowseItems,
+.inventory_page,
+.inventory_ctn,
+.tradeoffer,
+.help_page,
+.support_page,
+#page_root {
+  background-color: var(--moonlight-bg-primary) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.store_capsule,
+.store_main_capsule,
+.home_ctn,
+.home_page_content .home_content_item,
+.tab_item,
+.search_result_row,
+.wishlist_row,
+.market_listing_row,
+.market_listing_table_header,
+.profile_customization,
+.profile_leftcol,
+.profile_rightcol,
+.profile_header,
+.profile_header_content,
+.commentthread_area,
+.commentthread_entry,
+.workshopItem,
+.workshop_item,
+.commentthread_comment,
+.forum_topic,
+.forum_op,
+.forum_paging,
+.group_content {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.tab_item:hover,
+.search_result_row:hover,
+.wishlist_row:hover,
+.market_listing_row:hover,
+.workshopItem:hover,
+.workshop_item:hover,
+.forum_topic:hover {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-accent) !important;
+}
+
+.tab_item_name,
+.search_name,
+.title,
+.profile_header .persona_name,
+.workshopItemTitle,
+.workshop_item_title,
+.forum_topic_name {
+  color: var(--moonlight-fg-bright) !important;
+}
+
+.tab_item_details,
+.search_released,
+.discount_original_price,
+.profile_summary,
+.workshopItemDetails,
+.workshop_item_details,
+.forum_topic_details,
+.commentthread_comment_timestamp {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+.btn_green_steamui,
+.btnv6_green_white_innerfade,
+.btn_addtocart,
+.btn_medium,
+.btn_small,
+button[type="submit"],
+input[type="submit"],
+input[type="button"] {
+  background-color: var(--moonlight-action) !important;
+  background-image: linear-gradient(to right, var(--moonlight-action), var(--moonlight-action-hover)) !important;
+  border-color: var(--moonlight-action) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+.btn_green_steamui:hover,
+.btnv6_green_white_innerfade:hover,
+.btn_addtocart:hover,
+.btn_medium:hover,
+.btn_small:hover,
+button[type="submit"]:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+  background-color: var(--moonlight-action-hover) !important;
+  background-image: linear-gradient(to right, var(--moonlight-action-hover), var(--moonlight-accent)) !important;
+  border-color: var(--moonlight-accent) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+.discount_pct,
+.game_purchase_action_bg,
+.market_commodity_orders_header_promote,
+.friend_status_in_game {
+  background-color: var(--moonlight-success) !important;
+  color: var(--moonlight-bg-deepest) !important;
+}
+
+.price,
+.discount_final_price,
+.game_purchase_price,
+.market_listing_price,
+.market_table_value {
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.error,
+.error_text,
+.market_listing_table_message.error {
+  color: var(--moonlight-error) !important;
+}
+
+.warning,
+.warning_text,
+[class*="warning"] {
+  color: var(--moonlight-warning) !important;
+}
+
+.success,
+.success_text,
+.friend_status_online {
+  color: var(--moonlight-success) !important;
+}
+
+.notice_box,
+.notice_box_content,
+.info_box,
+[class*="InfoBanner"] {
+  background-color: var(--moonlight-info-surface) !important;
+  border-color: var(--moonlight-accent) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+.warning_box,
+.warning_box_content,
+[class*="WarningBanner"] {
+  background-color: var(--moonlight-warning-surface) !important;
+  border-color: var(--moonlight-warning) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+.error_box,
+.error_box_content,
+[class*="ErrorBanner"] {
+  background-color: var(--moonlight-error-surface) !important;
+  border-color: var(--moonlight-error) !important;
+  color: var(--moonlight-fg-selection) !important;
+}

@@ -1,0 +1,27 @@
+:root {
+    --color-surface-0: #1c1f33;
+    --color-surface-1: #191b2d;
+    --color-surface-2: #151627;
+    --color-surface-3: #444A73;
+    --color-surface-content: #C8D3F5;
+    --color-primary: #131421;
+    --color-primary-content: #C8D3F5;
+    --color-secondary: #7CAFFF;
+    --color-secondary-content: #ff0000; /* Idk what this does */
+    --color-tertiary: #444A73;
+    --color-tertiary-content: #D5DEF8;
+    --color-info: #00ff00; /* Idk what this does */
+    --color-info-content: #0000ff; /* Idk what this does */
+    --color-success: #7af8ca;
+    --color-success-content: oklch(26% 0.051 172.552);
+    --color-warning: #ffc777;
+    --color-warning-content: oklch(27% 0.077 45.635);
+    --color-error: #ff5370;
+    --color-error-content: oklch(25% 0.092 26.042);
+    --radius-box: 1rem;
+    --border-width: 1px;
+}
+
+#sidebar-container>div {
+    background: var(--color-surface-1);
+}

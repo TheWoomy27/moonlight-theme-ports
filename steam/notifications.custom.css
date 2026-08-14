@@ -1,0 +1,72 @@
+@import url("common.css");
+@import url("client-colors.generated.css");
+
+html,
+body,
+[class*="notificationtoasts_"],
+[class*="notifications_Container_"],
+[class*="notification_Toast_"],
+[class*="notification_Item_"] {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+[class*="notification_Toast_"]:hover,
+[class*="notification_Item_"]:hover {
+  background-color: var(--moonlight-fg-low) !important;
+  border-color: var(--moonlight-accent) !important;
+}
+
+[class*="notification_Title_"],
+[class*="notifications_Title_"] {
+  color: var(--moonlight-fg-bright) !important;
+}
+
+[class*="notification_Body_"],
+[class*="notification_Description_"],
+[class*="notification_Timestamp_"] {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+[class*="notification_Progress_"],
+[class*="notifications_Badge_"] {
+  background-color: var(--moonlight-action) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+[class*="notification_Error_"] {
+  color: var(--moonlight-error) !important;
+}
+
+[class*="notification_Warning_"] {
+  color: var(--moonlight-warning) !important;
+}
+
+[class*="notification_Success_"] {
+  color: var(--moonlight-success) !important;
+}
+
+/* Production Steam hash fallbacks, verified against the July 2026 client. */
+._1OOQPJx0nCNP9ME9toCmV7,
+._1OOQPJx0nCNP9ME9toCmV7 ._2NdiftmP-B3C4LPWnNGTCB,
+._1OOQPJx0nCNP9ME9toCmV7 ._3-H47wPl1Ng3lh7xGZOPIg {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+._1OOQPJx0nCNP9ME9toCmV7 ._2NdiftmP-B3C4LPWnNGTCB:hover,
+._1OOQPJx0nCNP9ME9toCmV7 ._3-H47wPl1Ng3lh7xGZOPIg:hover {
+  background-color: var(--moonlight-fg-low) !important;
+  border-color: var(--moonlight-accent) !important;
+}
+
+._1OOQPJx0nCNP9ME9toCmV7 ._1VRx9qVxigUC4qeM0NWNMR {
+  color: var(--moonlight-warning) !important;
+}
+
+._1OOQPJx0nCNP9ME9toCmV7 ._1KIwOtwkYQUtRoPyxlh3G- {
+  background-color: var(--moonlight-selection) !important;
+  color: var(--moonlight-link) !important;
+}

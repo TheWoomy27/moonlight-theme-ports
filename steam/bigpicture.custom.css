@@ -1,0 +1,162 @@
+@import url("common.css");
+@import url("client-colors.generated.css");
+
+html,
+body,
+body.gamepadui,
+#root,
+[class*="gamepadui_GamepadUI_"] {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+[class*="mainmenu_MainMenu_"] ,
+[class*="MainMenu_MainMenu_"],
+[class*="quickaccessmenu_QuickAccessMenu_"],
+[class*="gamepadtabbedpage_TabHeaderRowWrapper_"],
+[class*="gamepadui_Header_"] {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+[class*="gamepadtabbedpage_Tab_"],
+[class*="mainmenu_Item_"],
+[class*="MainMenu_Item_"],
+[class*="quickaccessmenu_MenuItem_"] {
+  color: var(--moonlight-fg-muted) !important;
+}
+
+[class*="gamepadtabbedpage_Tab_"]:hover,
+[class*="gamepadtabbedpage_Active_"],
+[class*="mainmenu_Item_"]:hover,
+[class*="MainMenu_Item_"]:hover,
+[class*="quickaccessmenu_MenuItem_"]:hover,
+[class*="gpfocus"] {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-accent) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+[class*="gamepadpagedsettings_PagedSettingsDialog_"],
+[class*="gamepadpagedsettings_Content_"],
+[class*="gamepadpagedsettings_PageList_"],
+[class*="gamepaddialog_Field_"],
+[class*="gamepaddialog_DialogContent_"] {
+  background-color: var(--moonlight-bg-primary) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+[class*="gamepaddialog_Field_"]:hover,
+[class*="gamepaddialog_Field_"][class*="Focused_"] {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-accent) !important;
+}
+
+[class*="basicappdetails_AppDetailsContainer_"],
+[class*="basicappdetails_PlaySection_"],
+[class*="basicappdetails_DetailsSection_"],
+[class*="appdetailssection_AppDetailsSectionContainer_"] {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+[class*="appportrait_LibraryItemBox_"]:hover,
+[class*="appportrait_LibraryItemBox_"][class*="Focused_"],
+[class*="libraryassetimage_Container_"][class*="Focused_"] {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-accent) !important;
+}
+
+[class*="gamepadbutton_Primary_"] ,
+[class*="appactionbutton_Green_"] {
+  background-color: var(--moonlight-action) !important;
+  background-image: linear-gradient(to right, var(--moonlight-action), var(--moonlight-action-hover)) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+[class*="gamepadslider_SliderTrack_"] ,
+[class*="gamepadslider_SliderNotch_"] {
+  background-color: var(--moonlight-bg-deepest) !important;
+}
+
+[class*="gamepadslider_SliderHandle_"] ,
+[class*="gamepadslider_FilledTrack_"] ,
+[class*="progressbar_ProgressBar_"] {
+  background-color: var(--moonlight-accent) !important;
+}
+
+[class*="Error_"],
+[class*="Failed_"] {
+  color: var(--moonlight-error) !important;
+}
+
+[class*="Warning_"] {
+  color: var(--moonlight-warning) !important;
+}
+
+[class*="Success_"],
+[class*="Running_"] {
+  color: var(--moonlight-success) !important;
+}
+
+/* Production Steam hash fallbacks, verified against the July 2026 client. */
+.HkTNMTzgCdY-DINJyKsGL,
+._2f6Nut1kQFb4WnCmz4uXDG,
+._3ui0T_bkByqAd4CjDV9qef,
+._3IBLc81yyL08OJ7rfKtF00 {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+._36lCIlna5tsMsvonK1uCXx,
+.V0cr-SAnDhzAWmPZdrJQJ,
+._2JobstxtZVYF3078DblN2M,
+._1d6VIquCc410kNE7rDAje6,
+._2kwFFHckg8jvnwJfg9-la8 {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-muted) !important;
+}
+
+._33vqr13-jdnjTkKKTh414f,
+._2sssIwe0duyIrFvat2oXzH,
+.DeJNSxAN_c3z2hJK84WYj,
+._3FPsT_PAuqtruuu_nVgeeW,
+._3lcGQmTLMCq8Sz8kMsOr8w,
+._3mgb-3_dHk3POEOVOh0Dvp,
+.CFTLX2wIKOK3hNV-fS7_V,
+.gNwozyl1BAcDyyhUKvx1Y,
+._18QCu-7MTzd51UpVbYysDy {
+  background-color: var(--moonlight-bg-primary) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+._11PBfip2UlKlY3vWSz8PA4,
+._2Yg4-kduvl1qxess3iLQyL,
+._2Yp7wOHxSia-kvIZoXzA0o,
+._2tYbweNgKYhawAUtGhUcMC,
+._3zRgrkiwoIp-ZN16HnZU91,
+.o-15D5mkPXAY9EQ-eyscm,
+.LYPXtQ-MbXCeitc8-tCDO,
+._2OqhLB_Q38RPTR0KZrheC7 {
+  background-color: var(--moonlight-accent) !important;
+  border-color: var(--moonlight-accent) !important;
+}
+
+._1AbErMQt3j46sNGHR3IoCb,
+._2_vG6TwMW2XtyLlTEaODH9 {
+  background-color: var(--moonlight-bg-deepest) !important;
+}
+
+._2WN2ZhQBxYTs8s4EOOPr6,
+._2kVw_wgJd5TfnNePlpwmN,
+._30iplBvtu2x5qDH5gkzuvV,
+._32HG8cZWitMAj4Ei8U5Cww,
+._3o2jhEGrGiVndMjUbNpOw- {
+  background-color: var(--moonlight-action) !important;
+  color: var(--moonlight-fg-selection) !important;
+}

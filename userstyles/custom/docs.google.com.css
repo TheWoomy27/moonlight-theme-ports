@@ -1,0 +1,419 @@
+* {
+    transition: 250ms ease-out all;
+}
+
+#docs-editor,
+#\30 -grid-table-container,
+#workspace-container,
+#two-panel-layout,
+#speakernotes-dragger,
+#pages>svg,
+#slides-view,
+.docs-homescreen-list-item,
+.docs-homescreen-list-header,
+.docs-gm,
+.docs-homescreen-item-container,
+#\:5h,
+#\:57,
+.kix-outlines-widget-header-contents,
+.navigation-widget,
+.kix-rotatingtilemanager,
+.docs-homescreen-floater-header-owner,
+.docs-homescreen-floater-header,
+.docs-homescreen-homescreenmain,
+.docs-homescreen-leftmenu,
+#kix-horizontal-ruler-container,
+.kix-appview-editor,
+.goog-toolbar-combo-button-input,
+.gb_Kd {
+    background: #1c1f33 !important;
+    fill: #1c1f33 !important;
+}
+
+.docs-hs-tmp-alwaysvisiblecontentholder,
+.goog-inline-block .docs-sheet-tab,
+#main-rail-group,
+#talk-track-rail-group,
+.grid-shim-end-ltr,
+.grid-shim-bottom,
+#grid-bottom-bar,
+#content-library-rail-server-rendered,
+.punch-filmstrip-controls,
+.punch-filmstrip-scroll,
+.docs-titlebar-buttons,
+.companion-app-switcher-container,
+#docs-chrome,
+.docs-hs-tmp-contractedcontentholder,
+.docs-homescreen-grid-item-metadata-container {
+    background: #191b2d !important;
+}
+
+.ac-renderer,
+#speakernotes-workspace,
+#speakernotes,
+.goog-menuitem,
+.goog-menu,
+.goog-menu-vertical,
+.docs-material-menu {
+    background: #151627 !important;
+    color: #c8d3f5 !important;
+}
+
+.grid-shim-end-ltr,
+.grid-shim-bottom,
+.grid-bottom-bar {
+    border: unset !important;
+}
+
+.goog-inline-block .docs-sheet-tab {
+    border: #191b2d !important;
+}
+
+.gb_Fd,
+div:nth-child(5)>#docs-homescreen-add,
+.miniChapterSwitcherView>.goog-inline-block,
+.miniChapterSwitcherNavigationEntryPointMask,
+.miniChapterSwitcherNavigationEntryPointIcon,
+.docs-homescreen-flex-auto>.goog-inline-block,
+.docs-hs-tmp-contractedheader-more {
+    background: #151627 !important;
+    border-radius: 200px !important;
+    color: #c8d3f5 !important;
+}
+
+.goog-menuitem-highlight,
+.goog-menuitem:hover,
+.docs-material-menuitem-highlight {
+    background: #444a73 !important;
+    color: #d5def8 !important;
+}
+
+#w183,
+#punch-slide-menu,
+#sketchy-arrange-menu,
+.goog-toolbar-combo-button-input,
+.goog-toolbar-menu-button-caption,
+.goog-toolbar-button-inner-box,
+#speakernotes-workspace>svg>g>g:nth-child(2)>path:nth-child(2),
+svg>g>g>path:nth-child(2),
+.docs-homescreen-overflowmenuitem-text,
+.docs-homescreen-list-item,
+.docs-homescreen-list-header,
+.gb_ze,
+.docs-title-input,
+.docs-homescreen-grid-item-title,
+#kix-outlines-widget-header-text-chaptered,
+.docs-homescreen-templates-templateview-title,
+.docs-homescreen-leftmenu-menuitem-text,
+.docs-homescreen-floater-header-title,
+#\:10>.goog-toolbar-combo-button-input,
+#docs-file-menu,
+#docs-edit-menu,
+#docs-view-menu,
+#docs-insert-menu,
+#docs-format-menu,
+#docs-tools-menu,
+#docs-extensions-menu,
+#docs-help-menu,
+.docs-save-indicator-caption,
+#kix-appview>div.miniChapterSwitcherContainerView.horizontalRulerAdjustment.verticalRulerAdjustment.breadcrumbSwitcherUiVariant>div>div>div>div>div.docs-material-gm-select-caption>div>div.miniChapterSwitcherChapterInfo>div.miniChapterSwitcherSelectedChapterInfo>div.miniChapterSwitcherSelectedChapterInfoText {
+    color: #c8d3f5 !important;
+}
+
+.docs-homescreen-list-item-time,
+.docs-homescreen-list-item-owner,
+.navigation-widget-empty-content,
+.docs-homescreen-templates-templateview-style,
+.docs-homescreen-grid-item-sort-identifier,
+.docs-homescreen-templates-templateview-brandauthor,
+.docs-homescreen-grid-item-time {
+    color: #828BB8 !important;
+}
+
+iframe:not(#I1_1556468545548):not(#I0_1556468545532):not(#I3_1556480864793):not(#I4_1556480940846),
+.docs-ruler,
+.docs-ruler-indent-start,
+.docs-ruler-indent-first-line,
+.docs-ruler-indent-end,
+.docs-explore-widget-button-inner-box svg,
+.docs-explore-icon,
+.app-switcher-button-icon-container svg,
+.docos-new-comment-icon,
+.goog-palette-cell,
+.goog-toolbar-separator,
+.goog-dimension-picker-unhighlighted,
+.goog-dimension-picker-highlighted,
+#docs-revisions-sidebar,
+.docs-mic-palette,
+.jfk-bubble-arrowimplafter,
+.jfk-bubble-arrowimplbefore,
+.modal-dialog-title-close,
+.ita-cp-lens,
+.ita-cp-hwt,
+.docs-link-linksuggestion-testlink {
+    filter: brightness(78%) contrast(151%) grayscale(22%) hue-rotate(194deg) invert(100%) saturate(300%);
+}
+
+.docs-title-input-label {
+    color: #00000000 !important;
+}
+
+#t-undo,
+#t-redo,
+#t-print,
+#t-paintformat,
+#t-zoom,
+#t-num-fmt-currency,
+#t-num-fmt-percent,
+#t-num-fmt-decimal-decrease,
+#t-num-fmt-decimal-increase,
+#t-num-fmt-other,
+#\:28>.goog-toolbar-combo-button-input,
+#t-bold,
+#t-italic,
+#t-strikethrough,
+#t-text-color,
+#t-cell-color,
+#t-border,
+#t-merge-button,
+#t-merge-menu,
+#t-align,
+#t-valign,
+#t-textwrap,
+#t-text-rotation,
+#t-insert-link,
+#t-insert-doco,
+#t-insert-chart,
+#t-autofilter-toggle,
+#t-autofilter-menu,
+#t-formula,
+#fillColorMenuButton,
+#lineColorMenuButton,
+#lineWidthMenuButton,
+#lineDashingMenuButton,
+#\:3s>.goog-toolbar-combo-button-input,
+#formatOptionsButton,
+#animationButton,
+#docs-toolbar-wrapper,
+#undoButton,
+#redoButton,
+#printButton,
+#spellGrammarCheckButton,
+#formatPainterButton,
+#zoomSelect,
+#headingStyleSelect,
+#docs-font-family,
+#fontSizeDecrement,
+#\:10>.goog-toolbar-combo-button-input,
+#fontSizeIncrement,
+#boldButton,
+#italicButton,
+#underlineButton,
+#textColorButton,
+#bgColorButton,
+#insertLinkButton,
+#insertCommentButton,
+#insertImageButton,
+#alignButton,
+#lineSpacingMenuButton,
+#addChecklistButton,
+#checklistPresetMenuButton,
+#addBulletButton,
+#bulletedListPresetMenuButton,
+#addNumberedBulletButton,
+#numberedListPresetMenuButton,
+#outdentButton,
+#indentButton,
+#clearFormattingButton,
+#docs-toolbar-mode-switcher,
+#moreButton,
+#viewModeButton,
+#newSlideButton,
+#zoomButton,
+#paintFormatButton,
+#selectButton,
+#textboxButton,
+#shapeButton,
+#lineButton,
+#lineMenuButton,
+#slideBackgroundButton,
+#slideLayoutMenuButton,
+#slideThemeButton,
+#slideTransitionButton,
+#livePointerDisabledToggleMenuButton,
+#livePointerDropdownMenuButton {
+    background: #1c1f33 !important;
+}
+
+.docs-icon-menu-20,
+#punch-start-presentation-right>.goog-flat-menu-button-dropdown,
+.docs-icon-add-to-drive-20,
+.docs-icon-decimal-decrease-20,
+.docs-icon-decimal-increase-20,
+.docs-icon-strikethrough-20,
+.goog-toolbar-menu-button-caption .docs-icon-border-all-20,
+.docs-icon-cell-merge-20,
+#t-merge-menu .docs-icon-img-container,
+#t-align .goog-toolbar-menu-button-dropdown .docs-icon-img-container,
+.goog-toolbar-menu-button-caption .docs-icon-valign-bottom-20,
+#t-valign .goog-toolbar-menu-button-dropdown .docs-icon-img-container,
+.goog-toolbar-menu-button-caption .docs-icon-format-text-overflow-20,
+#t-textwrap .goog-toolbar-menu-button-dropdown .docs-icon-img-container,
+.goog-toolbar-menu-button-caption .docs-icon-text-rotation-none-20,
+#t-text-rotation .goog-toolbar-menu-button-dropdown .docs-icon-img-container,
+.docs-icon-insert-chart-20,
+.goog-toolbar-button-inner-box .docs-icon-filter-alt-20,
+.docs-icon-table-view-20x20,
+#t-autofilter-menu .goog-toolbar-menu-button-dropdown .docs-icon-img-container,
+.docs-icon-insert-function-20,
+.docs-icon-fill-color-20,
+.docs-icon-border-color-20,
+.docs-icon-line-weight-20,
+.docs-icon-line-style-20,
+.docs-homescreen-grid-item-shared-icon .docs-homescreen-img,
+.docs-hs-tmp-contractedheader-overflowicon .docs-homescreen-img,
+.gb_1c:nth-child(1)>svg,
+.docs-homescreen-unfold-more-gm-24,
+#gbwa .gb_B,
+.docs-homescreen-list-view-24,
+.docs-homescreen-sort-roboto-24,
+.docs-homescreen-folder-outline-24,
+.docs-homescreen-floater-header-cell .docs-homescreen-owner-filter-label .docs-homescreen-img,
+.docs-homescreen-img,
+#\:r,
+.docs-icon-undo-20,
+.docs-icon-redo-20,
+.docs-icon-print-20,
+.docs-icon-spellcheck-20,
+.docs-icon-paint-format-20,
+#\:o>.goog-toolbar-combo-button-input,
+.goog-toolbar-combo-button-dropdown .docs-icon-img-container,
+#headingStyleSelect .docs-icon-img-container,
+#\:v,
+#docs-font-family .docs-icon-img-container,
+.docs-icon-remove-20,
+.docs-icon-add-20,
+.docs-icon-bold-20,
+.docs-icon-italic-20,
+.docs-icon-underline-20,
+.docs-icon-text-color-20,
+.docs-icon-format-ink-highlighter-20,
+.docs-icon-link-20,
+.docs-icon-add-comment-20,
+.docs-icon-image-type-20,
+.docs-icon-align-left-20,
+#alignButton .goog-toolbar-menu-button-dropdown .docs-icon-img-container,
+.docs-icon-line-spacing-20,
+.docs-icon-checklist-20,
+#checklistPresetMenuButton .docs-icon-img-container,
+.docs-icon-list-bullet-20,
+#bulletedListPresetMenuButton .docs-icon-img-container,
+.goog-toolbar-button-inner-box .docs-icon-list-number-20,
+#numberedListPresetMenuButton .docs-icon-img-container,
+.docs-icon-outdent-20,
+.docs-icon-indent-20,
+.docs-icon-format-clear-20,
+.goog-toolbar-menu-button-icon>.docs-icon-img-container,
+.goog-toolbar-menu-button-label,
+.docs-icon-expand-less-20,
+.docs-history-24,
+.docs-icon-comment-topbar-24,
+.docs-icon-meet-24,
+#docs-meet-in-editors-entrypointbutton>.goog-flat-menu-button-dropdown,
+.docs-icon-star-border-20,
+.goog-control-icon>.docs-icon-folder-move-20,
+.docs-icon-cloud-check-20,
+#docs-toolbar-mode-switcher .goog-toolbar-menu-button-dropdown,
+.docs-icon-more-vert-20,
+.docs-icon-add-20x20,
+.docs-icon-arrow-back-dark,
+.docs-sync-20,
+.docs-omnibox-autocomplete:nth-child(0),
+.docs-icon-list-20x20,
+.goog-menuitem-checkbox,
+.docs-icon-folder-move-20,
+#grid-view-icon>path,
+#grid-view-icon,
+#collapse-filmstrip>path,
+#collapse-filmstrip,
+.docs-icon-plus,
+.docs-icon-zoom-in-20,
+.docs-icon-arrow-selector-tool-20,
+.goog-toolbar-button-inner-box .docs-icon-editors-ia-text-fields,
+.docs-icon-shapes-20,
+.sketchy-icon-line,
+#lineMenuButton .docs-icon-img-container,
+.docs-icon-slide-library-20,
+.docs-icon-stack-hexagon-20x20,
+.docs-icon-stack-hexagon-20x20,
+.docs-icon-stock-media-20x20,
+.docs-icon-folder-20x20,
+.docs-icon-vids-20x20,
+.docs-icon-recorder-20x20,
+.speakernotes-dragger-thumb,
+.docs-icon-live-pointer-empty-20x20,
+#livePointerDropdownMenuButton .docs-icon-img-container {
+    filter: brightness(0) saturate(100%) invert(80%) sepia(3%) saturate(2758%) hue-rotate(193deg) brightness(107%) contrast(92%);
+}
+
+.docs-hs-tmp-contractedheader-separator,
+.docs-hs-tmp-common-separator,
+.goog-menuseparator {
+    filter: brightness(0) saturate(100%) invert(3%) sepia(22%) saturate(6734%) hue-rotate(227deg) brightness(77%) contrast(89%);
+}
+
+.docs-material .docs-sheet-active-tab,
+#punch-start-presentation-left,
+#punch-start-presentation-right,
+.chapter-label-content,
+.chapter-item-label-and-buttons-container,
+.jfk-button-action,
+#scb-quick-actions-menu-button {
+    color: #FFFFFF !important;
+    background: #7cafff !important;
+}
+
+.docs-sheet-tab-name {
+    color: #FFFFFF !important;
+}
+
+.scb-icon,
+.docs-sheet-tab-dropdown>.docs-icon-img-container,
+#scb-quick-actions-menu-button>.goog-flat-menu-button-dropdown {
+    filter: brightness(0) saturate(100%) invert(100%) sepia(2%) saturate(1694%) hue-rotate(296deg) brightness(101%) contrast(105%);
+}
+
+.assisted-actions-toolbar-omnibox,
+#docs-toolbar-mode-switcher>.goog-toolbar-menu-button-outer-box {
+    background: #2c2c3c !important;
+    border-radius: 200px !important;
+}
+
+.docs-icon-overflow-three-dots,
+.chapterItemIconContainer>.docs-icon>.docs-icon-img-container {
+    filter: brightness(100);
+}
+
+#editor-p-bg path,
+.docs-homescreen-list-item-cell>.docs-homescreen-icon>.docs-homescreen-img,
+.docs-homescreen-grid-item-icon .docs-homescreen-img,
+.docs-homescreen-2020q4-nav-docs-24,
+.docs-homescreen-2020q4-nav-sheets-24,
+.docs-homescreen-2020q4-nav-slides-24,
+.docs-homescreen-nav-vids-24,
+.docs-homescreen-2020q4-nav-forms-24,
+.docs-homescreen-2020q4-nav-drive-24 {
+    filter: unset;
+}
+
+.docs-homescreen-leftmenu-material-menu-header-text {
+    filter: brightness(0) saturate(100%) invert(58%) sepia(11%) saturate(1096%) hue-rotate(193deg) brightness(94%) contrast(89%);
+}
+
+.punch-filmstrip-visibility-toggle-icon-container {
+    background: unset;
+}
+
+.goog-inline-block>.goog-inline-block>.docs-icon>.docs-icon-img-container {
+    transition: unset;
+}

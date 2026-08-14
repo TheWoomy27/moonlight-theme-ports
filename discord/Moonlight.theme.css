@@ -1,0 +1,508 @@
+/**
+ * @name Moonlight
+ * @author TheWoomy27
+ * @version 2.0.0
+ * @description A native Discord recolor based on atomiks' Moonlight VS Code theme.
+ */
+
+/*
+ * Moonlight for Vesktop / Vencord
+ * Palette source: https://github.com/atomiks/moonlight-vscode-theme
+ *
+ * This file is self-contained. It deliberately avoids remote imports and
+ * Discord's generated class names, both of which are common points of failure.
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* Moonlight palette */
+  --moonlight-deepest: #131421;
+  --moonlight-dark: #191a2a;
+  --moonlight-secondary: #1e2030;
+  --moonlight-primary: #222436;
+  --moonlight-elevated: #2f334d;
+  --moonlight-white: #ffffff;
+  --moonlight-terminal: #d5def8;
+  --moonlight-text: #c8d3f5;
+  --moonlight-text-soft: #b4c2f0;
+  --moonlight-text-muted: #828bb8;
+  --moonlight-text-low: #444a73;
+  --moonlight-blue: #7cafff;
+  --moonlight-link: #60bdff;
+  --moonlight-cyan: #78dbff;
+  --moonlight-pale-cyan: #b4f9f8;
+  --moonlight-property: #a9b8e8;
+  --moonlight-purple: #af9fff;
+  --moonlight-comment: #7a88cf;
+  --moonlight-pink-red: #ff757f;
+  --moonlight-red: #ff5370;
+  --moonlight-pink: #fca7ea;
+  --moonlight-light-pink: #ff98a4;
+  --moonlight-magenta: #fd8aca;
+  --moonlight-coral: #fc7b7b;
+  --moonlight-yellow: #ffc777;
+  --moonlight-orange: #ff966c;
+  --moonlight-gold: #f8b576;
+  --moonlight-green: #7af8ca;
+  --moonlight-lime: #c3e88d;
+  --moonlight-null: #979bb6;
+  --moonlight-ignored: #777fab;
+  --moonlight-button: #3b63cf;
+  --moonlight-button-hover: #3d6fe0;
+  --moonlight-info-bg: #446bbb;
+  --moonlight-warning-bg: #ad7c43;
+  --moonlight-error-bg: #c53b53;
+}
+
+:root,
+.theme-dark,
+.theme-darker,
+.theme-midnight,
+.theme-light {
+  /* Current Discord surface tokens */
+  --app-frame-background: var(--moonlight-deepest);
+  --app-frame-border: var(--moonlight-dark);
+  --background-accent: var(--moonlight-elevated);
+  --background-base-low: var(--moonlight-primary);
+  --background-base-lower: var(--moonlight-secondary);
+  --background-base-lowest: var(--moonlight-deepest);
+  --background-brand: var(--moonlight-button);
+  --background-code: var(--moonlight-dark);
+  --background-code-addition: rgb(122 248 202 / 14%);
+  --background-code-deletion: rgb(255 83 112 / 14%);
+  --background-mod-muted: rgb(68 74 115 / 18%);
+  --background-mod-subtle: rgb(68 74 115 / 30%);
+  --background-mod-normal: rgb(68 74 115 / 45%);
+  --background-mod-strong: rgb(68 74 115 / 65%);
+  --background-scrim: rgb(19 20 33 / 72%);
+  --background-scrim-lightbox: rgb(19 20 33 / 92%);
+  --background-secondary-alt: var(--moonlight-dark);
+  --background-surface-high: var(--moonlight-elevated);
+  --background-surface-higher: var(--moonlight-elevated);
+  --background-surface-highest: var(--moonlight-elevated);
+  --background-voice-muted: rgb(255 83 112 / 14%);
+  --bg-surface-raised: var(--moonlight-elevated);
+  --card-background-default: var(--moonlight-secondary);
+  --card-border-default: var(--moonlight-dark);
+  --card-primary-pressed-bg: var(--moonlight-elevated);
+  --card-secondary-bg: rgb(68 74 115 / 20%);
+  --card-secondary-pressed-bg: var(--moonlight-elevated);
+  --channel-background-default: var(--moonlight-secondary);
+  --channeltextarea-background: var(--moonlight-dark);
+  --chat-background: var(--moonlight-primary);
+  --chat-background-default: var(--moonlight-primary);
+  --chat-border: var(--moonlight-dark);
+  --embed-background: var(--moonlight-secondary);
+  --embed-background-alternate: var(--moonlight-dark);
+  --home-background: var(--moonlight-secondary);
+  --modal-background: var(--moonlight-primary);
+  --modal-footer-background: var(--moonlight-secondary);
+
+  /* Current Discord text and icon tokens */
+  --channel-icon: var(--moonlight-text-muted);
+  --channel-text-area-placeholder: var(--moonlight-text-muted);
+  --channels-default: var(--moonlight-text-muted);
+  --chat-text-muted: var(--moonlight-text-muted);
+  --icon-default: var(--moonlight-text-soft);
+  --icon-invert: var(--moonlight-deepest);
+  --icon-link: var(--moonlight-link);
+  --icon-muted: var(--moonlight-text-muted);
+  --icon-strong: var(--moonlight-white);
+  --icon-subtle: var(--moonlight-property);
+  --interactive-icon-active: var(--moonlight-white);
+  --interactive-icon-default: var(--moonlight-text-soft);
+  --interactive-icon-hover: var(--moonlight-white);
+  --interactive-muted: var(--moonlight-text-low);
+  --interactive-text-active: var(--moonlight-white);
+  --interactive-text-default: var(--moonlight-text-soft);
+  --interactive-text-hover: var(--moonlight-white);
+  --logo-primary: var(--moonlight-white);
+  --text-brand: var(--moonlight-blue);
+  --text-default: var(--moonlight-text);
+  --text-invert: var(--moonlight-deepest);
+  --text-link: var(--moonlight-link);
+  --text-muted: var(--moonlight-text-muted);
+  --text-strong: var(--moonlight-white);
+  --text-subtle: var(--moonlight-property);
+  --textbox-markdown-syntax: var(--moonlight-comment);
+
+  /* Focus, selections, mentions, and message states */
+  --border-focus: var(--moonlight-blue);
+  --border-muted: rgb(68 74 115 / 45%);
+  --border-normal: var(--moonlight-text-low);
+  --border-strong: var(--moonlight-text-muted);
+  --border-subtle: var(--moonlight-dark);
+  --divider-color: var(--moonlight-dark);
+  --interactive-accent-background-active: var(--moonlight-info-bg);
+  --interactive-accent-background-default: rgb(124 175 255 / 18%);
+  --interactive-accent-background-hover: var(--moonlight-button-hover);
+  --interactive-accent-background-selected: var(--moonlight-button);
+  --interactive-background-active: rgb(68 74 115 / 58%);
+  --interactive-background-hover: rgb(68 74 115 / 36%);
+  --interactive-background-selected: var(--moonlight-elevated);
+  --mention-background: rgb(124 175 255 / 20%);
+  --mention-foreground: var(--moonlight-white);
+  --message-automod-background-default: rgb(255 83 112 / 8%);
+  --message-automod-background-hover: rgb(255 83 112 / 13%);
+  --message-background-hover: rgb(68 74 115 / 22%);
+  --message-highlight-background-default: rgb(124 175 255 / 14%);
+  --message-highlight-background-hover: rgb(124 175 255 / 20%);
+  --message-mentioned-background-default: rgb(255 199 119 / 10%);
+  --message-mentioned-background-hover: rgb(255 199 119 / 15%);
+
+  /* Inputs */
+  --input-background-default: var(--moonlight-dark);
+  --input-background-error-default: rgb(255 83 112 / 10%);
+  --input-border-active: var(--moonlight-blue);
+  --input-border-default: var(--moonlight-elevated);
+  --input-border-error-default: var(--moonlight-red);
+  --input-border-hover: var(--moonlight-text-muted);
+  --input-border-readonly: var(--moonlight-dark);
+  --input-icon-default: var(--moonlight-text-muted);
+  --input-placeholder-text-default: var(--moonlight-text-muted);
+  --input-text-default: var(--moonlight-text);
+  --input-text-error-default: var(--moonlight-text);
+
+  /* Primary, secondary, success, and destructive controls */
+  --control-brand-foreground: var(--moonlight-blue);
+  --control-brand-foreground-new: var(--moonlight-blue);
+  --control-primary-background-active: var(--moonlight-info-bg);
+  --control-primary-background-default: var(--moonlight-button);
+  --control-primary-background-hover: var(--moonlight-button-hover);
+  --control-primary-border-active: rgb(255 255 255 / 10%);
+  --control-primary-border-default: rgb(255 255 255 / 8%);
+  --control-primary-border-hover: rgb(255 255 255 / 10%);
+  --control-primary-icon-active: var(--moonlight-white);
+  --control-primary-icon-default: var(--moonlight-white);
+  --control-primary-icon-hover: var(--moonlight-white);
+  --control-primary-text-active: var(--moonlight-white);
+  --control-primary-text-default: var(--moonlight-white);
+  --control-primary-text-hover: var(--moonlight-white);
+  --control-secondary-background-active: rgb(68 74 115 / 64%);
+  --control-secondary-background-default: rgb(68 74 115 / 38%);
+  --control-secondary-background-hover: rgb(68 74 115 / 52%);
+  --control-secondary-border-active: var(--moonlight-text-low);
+  --control-secondary-border-default: var(--moonlight-dark);
+  --control-secondary-border-hover: var(--moonlight-text-low);
+  --control-secondary-icon-active: var(--moonlight-white);
+  --control-secondary-icon-default: var(--moonlight-text);
+  --control-secondary-icon-hover: var(--moonlight-white);
+  --control-secondary-text-active: var(--moonlight-white);
+  --control-secondary-text-default: var(--moonlight-text);
+  --control-secondary-text-hover: var(--moonlight-white);
+  --control-connected-background-active: #3f9478;
+  --control-connected-background-default: #337961;
+  --control-connected-background-hover: #39886d;
+  --control-connected-icon-active: var(--moonlight-deepest);
+  --control-connected-icon-default: var(--moonlight-deepest);
+  --control-connected-icon-hover: var(--moonlight-deepest);
+  --control-connected-text-active: var(--moonlight-deepest);
+  --control-connected-text-default: var(--moonlight-deepest);
+  --control-connected-text-hover: var(--moonlight-deepest);
+  --control-critical-primary-background-active: var(--moonlight-error-bg);
+  --control-critical-primary-background-default: #a93449;
+  --control-critical-primary-background-hover: #b9374e;
+  --control-critical-primary-icon-active: var(--moonlight-white);
+  --control-critical-primary-icon-default: var(--moonlight-white);
+  --control-critical-primary-icon-hover: var(--moonlight-white);
+  --control-critical-primary-text-active: var(--moonlight-white);
+  --control-critical-primary-text-default: var(--moonlight-white);
+  --control-critical-primary-text-hover: var(--moonlight-white);
+  --control-critical-secondary-background-active: rgb(255 83 112 / 20%);
+  --control-critical-secondary-background-default: rgb(255 83 112 / 12%);
+  --control-critical-secondary-background-hover: rgb(255 83 112 / 16%);
+  --control-critical-secondary-icon-active: var(--moonlight-red);
+  --control-critical-secondary-icon-default: var(--moonlight-red);
+  --control-critical-secondary-icon-hover: var(--moonlight-red);
+  --control-critical-secondary-text-active: var(--moonlight-red);
+  --control-critical-secondary-text-default: var(--moonlight-red);
+  --control-critical-secondary-text-hover: var(--moonlight-red);
+
+  /* Feedback and presence */
+  --background-feedback-critical: rgb(255 83 112 / 13%);
+  --background-feedback-info: rgb(96 189 255 / 13%);
+  --background-feedback-notification: var(--moonlight-button);
+  --background-feedback-positive: rgb(122 248 202 / 13%);
+  --background-feedback-warning: rgb(255 199 119 / 13%);
+  --border-feedback-critical: var(--moonlight-red);
+  --border-feedback-info: var(--moonlight-link);
+  --border-feedback-positive: var(--moonlight-green);
+  --border-feedback-warning: var(--moonlight-yellow);
+  --icon-feedback-critical: var(--moonlight-red);
+  --icon-feedback-info: var(--moonlight-link);
+  --icon-feedback-notification: var(--moonlight-button);
+  --icon-feedback-positive: var(--moonlight-green);
+  --icon-feedback-warning: var(--moonlight-yellow);
+  --notice-background-critical: var(--moonlight-error-bg);
+  --notice-background-info: var(--moonlight-info-bg);
+  --notice-background-positive: #337961;
+  --notice-background-warning: var(--moonlight-warning-bg);
+  --notice-text-critical: var(--moonlight-white);
+  --notice-text-info: var(--moonlight-white);
+  --notice-text-positive: var(--moonlight-white);
+  --notice-text-warning: var(--moonlight-white);
+  --status-danger: var(--moonlight-pink-red);
+  --status-dnd: var(--moonlight-pink-red);
+  --status-idle: var(--moonlight-yellow);
+  --status-offline: var(--moonlight-ignored);
+  --status-online: var(--moonlight-green);
+  --status-positive: var(--moonlight-green);
+  --status-positive-background: #337961;
+  --status-positive-text: var(--moonlight-white);
+  --status-speaking: var(--moonlight-green);
+  --status-streaming: var(--moonlight-purple);
+  --status-warning: var(--moonlight-yellow);
+  --status-warning-background: var(--moonlight-warning-bg);
+  --status-warning-text: var(--moonlight-white);
+  --text-feedback-critical: var(--moonlight-red);
+  --text-feedback-info: var(--moonlight-link);
+  --text-feedback-positive: var(--moonlight-green);
+  --text-feedback-warning: var(--moonlight-yellow);
+  --text-status-dnd: var(--moonlight-pink-red);
+  --text-status-idle: var(--moonlight-yellow);
+  --text-status-offline: var(--moonlight-ignored);
+  --text-status-online: var(--moonlight-green);
+  --icon-status-dnd: var(--moonlight-pink-red);
+  --icon-status-idle: var(--moonlight-yellow);
+  --icon-status-offline: var(--moonlight-ignored);
+  --icon-status-online: var(--moonlight-green);
+  --text-voice-connected: var(--moonlight-green);
+  --text-voice-disconnected: var(--moonlight-red);
+  --text-voice-speaking: var(--moonlight-green);
+  --icon-voice-connected: var(--moonlight-green);
+  --icon-voice-disconnected: var(--moonlight-red);
+  --icon-voice-muted: var(--moonlight-red);
+  --icon-voice-speaking: var(--moonlight-green);
+
+  /* Unread and mention-count badges */
+  --badge-background-brand: var(--moonlight-button);
+  --badge-background-default: var(--moonlight-button);
+  --badge-notification-background: var(--moonlight-button);
+  --badge-text-brand: var(--moonlight-white);
+  --badge-text-default: var(--moonlight-white);
+
+  /* Discord's native Highlight.js semantic tokens */
+  --text-code: var(--moonlight-terminal);
+  --text-code-addition: var(--moonlight-green);
+  --text-code-attribute: var(--moonlight-gold);
+  --text-code-builtin: var(--moonlight-orange);
+  --text-code-bullet: var(--moonlight-lime);
+  --text-code-comment: var(--moonlight-comment);
+  --text-code-decorator: var(--moonlight-pink);
+  --text-code-deletion: var(--moonlight-red);
+  --text-code-error: var(--moonlight-red);
+  --text-code-escape: var(--moonlight-cyan);
+  --text-code-keyword: var(--moonlight-purple);
+  --text-code-link: var(--moonlight-link);
+  --text-code-namespace: var(--moonlight-magenta);
+  --text-code-number: var(--moonlight-orange);
+  --text-code-operator: var(--moonlight-cyan);
+  --text-code-property: var(--moonlight-lime);
+  --text-code-regexp: var(--moonlight-pale-cyan);
+  --text-code-section: var(--moonlight-yellow);
+  --text-code-string: var(--moonlight-green);
+  --text-code-tag: var(--moonlight-pink-red);
+  --text-code-title: var(--moonlight-blue);
+  --text-code-type: var(--moonlight-yellow);
+  --text-code-variable: var(--moonlight-text);
+
+  /* ANSI colors used by Discord code blocks */
+  --ansi-black: #000000;
+  --ansi-red: var(--moonlight-red);
+  --ansi-green: var(--moonlight-green);
+  --ansi-yellow: var(--moonlight-yellow);
+  --ansi-blue: var(--moonlight-blue);
+  --ansi-magenta: var(--moonlight-pink);
+  --ansi-cyan: var(--moonlight-cyan);
+  --ansi-white: var(--moonlight-text);
+  --ansi-bright-black: var(--moonlight-text-muted);
+  --ansi-bright-red: var(--moonlight-red);
+  --ansi-bright-green: var(--moonlight-green);
+  --ansi-bright-yellow: var(--moonlight-yellow);
+  --ansi-bright-blue: var(--moonlight-blue);
+  --ansi-bright-magenta: var(--moonlight-pink);
+  --ansi-bright-cyan: var(--moonlight-cyan);
+  --ansi-bright-white: var(--moonlight-text);
+
+  /* Scrollbars and spoilers */
+  --scrollbar-auto-scrollbar-color-thumb: var(--moonlight-text-low);
+  --scrollbar-auto-scrollbar-color-track: var(--moonlight-deepest);
+  --scrollbar-auto-thumb: var(--moonlight-text-low);
+  --scrollbar-auto-track: var(--moonlight-deepest);
+  --scrollbar-thin-thumb: var(--moonlight-text-low);
+  --scrollbar-thin-track: transparent;
+  --spoiler-hidden-background: var(--moonlight-text-low);
+  --spoiler-hidden-background-hover: var(--moonlight-text-muted);
+  --spoiler-revealed-background: var(--moonlight-dark);
+
+  /* Legacy Discord and Vencord plugin aliases */
+  --background-primary: var(--moonlight-primary);
+  --background-secondary: var(--moonlight-secondary);
+  --background-tertiary: var(--moonlight-deepest);
+  --background-floating: var(--moonlight-dark);
+  --background-mobile-primary: var(--moonlight-primary);
+  --background-mobile-secondary: var(--moonlight-secondary);
+  --background-modifier-hover: rgb(68 74 115 / 36%);
+  --background-modifier-active: rgb(68 74 115 / 58%);
+  --background-modifier-selected: var(--moonlight-elevated);
+  --background-modifier-accent: var(--moonlight-dark);
+  --deprecated-card-bg: var(--moonlight-secondary);
+  --deprecated-card-editable-bg: var(--moonlight-dark);
+  --deprecated-panel-background: var(--moonlight-secondary);
+  --header-primary: var(--moonlight-white);
+  --header-secondary: var(--moonlight-text-soft);
+  --text-normal: var(--moonlight-text);
+  --text-positive: var(--moonlight-green);
+  --text-warning: var(--moonlight-yellow);
+  --text-danger: var(--moonlight-red);
+  --interactive-normal: var(--moonlight-text-soft);
+  --interactive-hover: var(--moonlight-white);
+  --interactive-active: var(--moonlight-white);
+  --channel-text-area-bg: var(--moonlight-dark);
+  --input-background: var(--moonlight-dark);
+  --profile-body-background-color: var(--moonlight-primary);
+  --profile-gradient-primary-color: var(--moonlight-primary);
+  --profile-gradient-secondary-color: var(--moonlight-secondary);
+  --online-color: var(--moonlight-green);
+  --idle-color: var(--moonlight-yellow);
+  --dnd-color: var(--moonlight-pink-red);
+  --streaming-color: var(--moonlight-purple);
+  --offline-color: var(--moonlight-ignored);
+
+  /* Older palette variables still consumed by some plugins */
+  --brand-360: var(--moonlight-blue);
+  --brand-360-hsl: 217 100% 74%;
+  --brand-500: var(--moonlight-button);
+  --brand-500-hsl: 224 61% 52%;
+  --brand-530: var(--moonlight-button-hover);
+  --brand-530-hsl: 222 72% 56%;
+  --brand-560: var(--moonlight-info-bg);
+  --brand-560-hsl: 220 47% 50%;
+  --blue-345: var(--moonlight-link);
+  --blue-345-hsl: 205 100% 69%;
+  --green-360: var(--moonlight-green);
+  --green-360-hsl: 158 90% 73%;
+  --red-400: var(--moonlight-pink-red);
+  --red-400-hsl: 356 100% 73%;
+  --yellow-300: var(--moonlight-yellow);
+  --yellow-300-hsl: 35 100% 73%;
+
+  /* Older ANSI aliases */
+  --custom-ansi-color-0: var(--ansi-black);
+  --custom-ansi-color-1: var(--ansi-red);
+  --custom-ansi-color-2: var(--ansi-green);
+  --custom-ansi-color-3: var(--ansi-yellow);
+  --custom-ansi-color-4: var(--ansi-blue);
+  --custom-ansi-color-5: var(--ansi-magenta);
+  --custom-ansi-color-6: var(--ansi-cyan);
+  --custom-ansi-color-7: var(--ansi-white);
+  --custom-ansi-color-8: var(--ansi-bright-black);
+  --custom-ansi-color-9: var(--ansi-bright-red);
+  --custom-ansi-color-10: var(--ansi-bright-green);
+  --custom-ansi-color-11: var(--ansi-bright-yellow);
+  --custom-ansi-color-12: var(--ansi-bright-blue);
+  --custom-ansi-color-13: var(--ansi-bright-magenta);
+  --custom-ansi-color-14: var(--ansi-bright-cyan);
+  --custom-ansi-color-15: var(--ansi-bright-white);
+}
+
+::selection {
+  color: var(--moonlight-white);
+  background: var(--moonlight-info-bg);
+}
+
+#app-mount,
+body {
+  background-color: var(--moonlight-deepest);
+}
+
+/*
+ * Discord re-declares presence tokens in late-loaded theme and color-mix rules.
+ * These narrow overrides keep those rules from restoring Discord's stock
+ * green, yellow, and red after the Vencord theme has loaded.
+ */
+:root,
+.theme-dark,
+.theme-darker,
+.theme-midnight,
+.theme-light,
+.custom-user-profile-theme {
+  --status-danger: var(--moonlight-pink-red) !important;
+  --status-dnd: var(--moonlight-pink-red) !important;
+  --status-idle: var(--moonlight-yellow) !important;
+  --status-offline: var(--moonlight-ignored) !important;
+  --status-online: var(--moonlight-green) !important;
+  --status-speaking: var(--moonlight-green) !important;
+  --status-streaming: var(--moonlight-purple) !important;
+  --text-status-dnd: var(--moonlight-pink-red) !important;
+  --text-status-idle: var(--moonlight-yellow) !important;
+  --text-status-offline: var(--moonlight-ignored) !important;
+  --text-status-online: var(--moonlight-green) !important;
+  --icon-status-dnd: var(--moonlight-pink-red) !important;
+  --icon-status-idle: var(--moonlight-yellow) !important;
+  --icon-status-offline: var(--moonlight-ignored) !important;
+  --icon-status-online: var(--moonlight-green) !important;
+  --text-voice-connected: var(--moonlight-green) !important;
+  --text-voice-disconnected: var(--moonlight-red) !important;
+  --text-voice-speaking: var(--moonlight-green) !important;
+  --icon-voice-connected: var(--moonlight-green) !important;
+  --icon-voice-disconnected: var(--moonlight-red) !important;
+  --icon-voice-muted: var(--moonlight-red) !important;
+  --icon-voice-speaking: var(--moonlight-green) !important;
+  --online-color: var(--moonlight-green) !important;
+  --idle-color: var(--moonlight-yellow) !important;
+  --dnd-color: var(--moonlight-pink-red) !important;
+  --streaming-color: var(--moonlight-purple) !important;
+  --offline-color: var(--moonlight-ignored) !important;
+
+  /* Current Discord source colors used by its late color-mix rules. */
+  --green-new-40: var(--moonlight-green) !important;
+  --green-new-40-hsl: 158 90% 73% !important;
+  --red-new-45: var(--moonlight-pink-red) !important;
+  --red-new-45-hsl: 356 100% 73% !important;
+  --yellow-new-22: var(--moonlight-yellow) !important;
+  --yellow-new-22-hsl: 35 100% 73% !important;
+  --green-360: var(--moonlight-green) !important;
+  --green-360-hsl: 158 90% 73% !important;
+  --red-400: var(--moonlight-pink-red) !important;
+  --red-400-hsl: 356 100% 73% !important;
+  --yellow-300: var(--moonlight-yellow) !important;
+  --yellow-300-hsl: 35 100% 73% !important;
+}
+
+/*
+ * Avatar presence indicators are rendered from literal colors by Discord's
+ * JavaScript rather than from the semantic CSS tokens above. Match both the
+ * stable status mask names and the literal presentation colors. The latter
+ * also covers the short React-Spring transition between presence states.
+ */
+svg :is(circle, ellipse, path, polygon, rect)[mask*="status-online"],
+svg :is(circle, ellipse, path, polygon, rect)[fill="#45a366"],
+svg :is(circle, ellipse, path, polygon, rect)[style*="69, 163, 102"] {
+  fill: var(--moonlight-green) !important;
+}
+
+svg :is(circle, ellipse, path, polygon, rect)[mask*="status-idle"],
+svg :is(circle, ellipse, path, polygon, rect)[fill="#ffc04e"],
+svg :is(circle, ellipse, path, polygon, rect)[style*="255, 192, 78"] {
+  fill: var(--moonlight-yellow) !important;
+}
+
+svg :is(circle, ellipse, path, polygon, rect)[mask*="status-dnd"],
+svg :is(circle, ellipse, path, polygon, rect)[fill="#da3e44"],
+svg :is(circle, ellipse, path, polygon, rect)[style*="218, 62, 68"] {
+  fill: var(--moonlight-pink-red) !important;
+}
+
+svg :is(circle, ellipse, path, polygon, rect)[mask*="status-streaming"],
+svg :is(circle, ellipse, path, polygon, rect)[fill="#9147ff"],
+svg :is(circle, ellipse, path, polygon, rect)[style*="145, 71, 255"] {
+  fill: var(--moonlight-purple) !important;
+}
+
+svg :is(circle, ellipse, path, polygon, rect)[mask*="status-offline"],
+svg :is(circle, ellipse, path, polygon, rect)[fill="#84858d"],
+svg :is(circle, ellipse, path, polygon, rect)[style*="132, 133, 141"] {
+  fill: var(--moonlight-ignored) !important;
+}

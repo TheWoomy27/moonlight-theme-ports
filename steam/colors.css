@@ -1,0 +1,187 @@
+:root {
+  /*
+   * @name Deepest Background
+   * @description Checkboxes, deep wells, and the darkest isolated surfaces.
+   */
+  --moonlight-bg-deepest: #131421;
+
+  /*
+   * @name Dark Background
+   * @description Inputs, menus, borders, and recessed controls.
+   */
+  --moonlight-bg-dark: #191a2a;
+
+  /*
+   * @name Secondary Background
+   * @description Sidebars, title bars, navigation, and secondary panels.
+   */
+  --moonlight-bg-secondary: #1e2030;
+
+  /*
+   * @name Primary Background
+   * @description Main library, chat, store, and dialog canvas.
+   */
+  --moonlight-bg-primary: #222436;
+
+  /*
+   * @name Elevated Background
+   * @description Selected rows, cards, hover states, and notifications.
+   */
+  --moonlight-bg-elevated: #2f334d;
+
+  /*
+   * @name Primary Text
+   * @description Standard text and active navigation labels.
+   */
+  --moonlight-fg-primary: #c8d3f5;
+
+  /*
+   * @name Bright Text
+   * @description Headings and especially prominent text.
+   */
+  --moonlight-fg-bright: #d5def8;
+
+  /*
+   * @name Muted Text
+   * @description Secondary labels and supporting information.
+   */
+  --moonlight-fg-muted: #b4c2f0;
+
+  /*
+   * @name Inactive Text
+   * @description Disabled, inactive, and low-priority labels.
+   */
+  --moonlight-fg-inactive: #828bb8;
+
+  /*
+   * @name Low Contrast
+   * @description Dividers, subdued borders, and scrollbar tracks.
+   */
+  --moonlight-fg-low: #444a73;
+
+  /*
+   * @name Selection Text
+   * @description Text placed on strong selections and primary buttons.
+   */
+  --moonlight-fg-selection: #ffffff;
+
+  /*
+   * @name Primary Button
+   * @description Main actions, badges, and active progress indicators.
+   */
+  --moonlight-action: #3b63cf;
+
+  /*
+   * @name Primary Button Hover
+   * @description Hover and focus state for main actions.
+   */
+  --moonlight-action-hover: #3d6fe0;
+
+  /*
+   * @name Information Surface
+   * @description Informational banners and validation backgrounds.
+   */
+  --moonlight-info-surface: #446bbb;
+
+  /*
+   * @name Focus Accent
+   * @description Focus rings, active tabs, and highlighted controls.
+   */
+  --moonlight-accent: #7cafff;
+
+  /*
+   * @name Link
+   * @description Standard links and interactive text.
+   */
+  --moonlight-link: #60bdff;
+
+  /*
+   * @name Link Hover
+   * @description Hovered links and high-energy highlights.
+   */
+  --moonlight-link-hover: #78dbff;
+
+  /*
+   * @name Success
+   * @description Running games, successful states, and positive progress.
+   */
+  --moonlight-success: #7af8ca;
+
+  /*
+   * @name In Game
+   * @description Friends currently in a game and added-state indicators.
+   */
+  --moonlight-ingame: #c3e88d;
+
+  /*
+   * @name Warning
+   * @description Warnings, queued work, and attention states.
+   */
+  --moonlight-warning: #ffc777;
+
+  /*
+   * @name Warning Surface
+   * @description Warning banners and validation backgrounds.
+   */
+  --moonlight-warning-surface: #ad7c43;
+
+  /*
+   * @name Orange
+   * @description Secondary warning and special-value states.
+   */
+  --moonlight-orange: #ff966c;
+
+  /*
+   * @name Error
+   * @description Errors, destructive actions, and failed states.
+   */
+  --moonlight-error: #ff5370;
+
+  /*
+   * @name Error Surface
+   * @description Error banners and validation backgrounds.
+   */
+  --moonlight-error-surface: #c53b53;
+
+  /*
+   * @name Destructive Hover
+   * @description Hover state for destructive actions.
+   */
+  --moonlight-error-hover: #ff757f;
+
+  /*
+   * @name Purple Accent
+   * @description Secondary badges and special feature highlights.
+   */
+  --moonlight-purple: #af9fff;
+
+  /*
+   * @name Pink Accent
+   * @description Tertiary badges and decorative status accents.
+   */
+  --moonlight-pink: #fca7ea;
+
+  /*
+   * @name Overlay
+   * @description Modal backdrop color.
+   */
+  --moonlight-overlay: rgba(19, 20, 33, 0.86);
+
+  /*
+   * @name Selection
+   * @description Selected text and translucent focus fill.
+   */
+  --moonlight-selection: rgba(124, 175, 255, 0.28);
+
+  /*
+   * @name Subtle Border
+   * @description Translucent borders and dividers.
+   */
+  --moonlight-border: rgba(130, 139, 184, 0.28);
+
+  /*
+   * @name Scrollbar
+   * @description Scrollbar thumb color.
+   */
+  --moonlight-scrollbar: rgba(130, 139, 184, 0.38);
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Moonlight",
+  "author": "Austin",
+  "description": "A color-only Millennium theme for Steam based on Atomiks' Moonlight VS Code palette.",
+  "version": "1.1.0",
+  "RootColors": "colors.css",
+  "Steam-WebKit": "webkit.css",
+  "Patches": [
+    {
+      "MatchRegexString": "^Steam$",
+      "TargetCss": "libraryroot.custom.css"
+    },
+    {
+      "MatchRegexString": "^OverlayBrowser_Browser$|^SP Overlay:|^SteamBrowser_Find$|^OverlayTab\\d+_Find$",
+      "TargetCss": "libraryroot.custom.css"
+    },
+    {
+      "MatchRegexString": "Supernav$|Menu$|ModalDialogPopup|FullModalOverlay",
+      "TargetCss": "libraryroot.custom.css"
+    },
+    {
+      "MatchRegexString": "friendsui-container",
+      "TargetCss": "friends.custom.css"
+    },
+    {
+      "MatchRegexString": "^Steam Big Picture Mode$|^QuickAccess_|^MainMenu_",
+      "TargetCss": "bigpicture.custom.css"
+    },
+    {
+      "MatchRegexString": "^notificationtoasts_",
+      "TargetCss": "notifications.custom.css"
+    }
+  ]
+}

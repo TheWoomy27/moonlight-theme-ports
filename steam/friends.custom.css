@@ -1,0 +1,254 @@
+@import url("common.css");
+@import url("client-colors.generated.css");
+
+html.client_chat_frame,
+html.client_chat_frame body,
+.friendsui-container,
+.friendsui-container body,
+.chat_main,
+.chatDialogs,
+.multiChatDialog,
+.chatWindow,
+.chatBody,
+.chatHistory,
+.chatHistoryScroll {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.friendsListContainer,
+.friendlist,
+.friendlist > *,
+.friendListHeaderContainer,
+.friendlistListContainer,
+.chatRoomListContainer,
+.ChatRoomList,
+.MemberListColumn {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-muted) !important;
+}
+
+.chatHeader,
+.ChatTabs,
+.chatTabList,
+.chatTabSelector,
+.socialListTab,
+.tabLabel {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.inputContainer,
+.chatEntry,
+.chatEntry textarea,
+.socialInputContainer,
+.socialInputContainer input {
+  background-color: var(--moonlight-bg-dark) !important;
+  border-color: var(--moonlight-border) !important;
+  caret-color: var(--moonlight-accent) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.inputContainer:focus-within,
+.chatEntry:focus-within,
+.socialInputContainer:focus-within {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-accent) !important;
+}
+
+.friend,
+.friendGroup,
+.gameGroup,
+.quickAccessFriend,
+.ChatMessageBlock,
+.msg {
+  border-color: transparent !important;
+  color: var(--moonlight-fg-muted) !important;
+}
+
+.friend:hover,
+.friendGroup:hover,
+.gameGroup:hover,
+.quickAccessFriend:hover,
+.ChatMessageBlock:hover,
+.chatTabSelector:hover {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.friend.selected,
+.friend.active,
+.friendGroup.selected,
+.gameGroup.selected,
+.chatTabSelector.active,
+.chatTabSelector.selected,
+.unreadFriend {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+.friendGroup .groupName,
+.gameGroup .groupName,
+.clanName,
+.ChatSpeaker,
+.activeVoiceName {
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.groupCount,
+.activeVoiceLabels,
+.persona_menu_descriptor,
+.persona_menu_dnd_descriptor {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+.online,
+.online .friend,
+.online .personaName,
+.online .avatarStatus {
+  color: var(--moonlight-link) !important;
+  border-color: var(--moonlight-link) !important;
+}
+
+.ingame,
+.ingame .friend,
+.ingame .personaName,
+.ingame .avatarStatus {
+  color: var(--moonlight-ingame) !important;
+  border-color: var(--moonlight-ingame) !important;
+}
+
+.offline,
+.awayOrSnooze,
+.offline .personaName,
+.awayOrSnooze .personaName,
+.offline .avatarStatus,
+.awayOrSnooze .avatarStatus {
+  color: var(--moonlight-fg-inactive) !important;
+  border-color: var(--moonlight-fg-inactive) !important;
+}
+
+.requestsNumber,
+.unreadFriend .unreadCount,
+[class*="UnreadBadge_"] {
+  background-color: var(--moonlight-action) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+.searchIconButton,
+.friendListButton,
+.friendRequestButton,
+.TabSearchButton,
+.ContextMenuButton {
+  background-color: transparent !important;
+  color: var(--moonlight-fg-muted) !important;
+}
+
+.searchIconButton:hover,
+.friendListButton:hover,
+.friendRequestButton:hover,
+.TabSearchButton:hover,
+.ContextMenuButton:hover {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+.friendsui-container svg,
+html.client_chat_frame svg {
+  fill: currentColor !important;
+}
+
+/* Production Steam hash fallbacks, verified against the July 2026 client. */
+.friendlist .currentUserContainer,
+.friendlist .socialListTab,
+.friendlist .friendlistListContainer .friendGroup,
+.friendlist .friendsListSectionTitle,
+.friendlist .chatRoomListContainer .ChatRoomList .ChatRoomListGroupItem_header {
+  background-color: var(--moonlight-bg-secondary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.friendlist .socialListTab .TabSearchButton .inputContainer input,
+.friendlist .quickAccessFriends,
+.friendlist .friendlistListContainer,
+.friendlist .chatRoomListContainer,
+.chatWindow .chatEntry,
+._3Ule3rolhZJiBN4yNNtk1s {
+  background-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.friendlist .quickAccessFriends .favoriteElement,
+.chatWindow,
+._2XZq-_f6npaQdAgeRzKIkz.Yd-DsWkYiFiYwpci--Yk_,
+.chatTabSelector:hover {
+  background-color: var(--moonlight-bg-primary) !important;
+}
+
+.friendlist .friendlistListContainer .friendGroup .friend:hover,
+.friendlist .chatRoomListContainer .ChatRoomList .ChatRoomListGroupItem_header:hover,
+._2XZq-_f6npaQdAgeRzKIkz,
+.chatTabSelector,
+.ChatSpeaker,
+.msg._3qYm9oxf8MdyvQDJgbfCrF {
+  background-color: var(--moonlight-bg-elevated) !important;
+}
+
+.friendlist .online ._3h-QRJGxnVOIExtHD1R0f2 {
+  border-color: var(--moonlight-link) !important;
+}
+
+.friendlist .awayOrSnooze ._3h-QRJGxnVOIExtHD1R0f2 {
+  border-color: var(--moonlight-warning) !important;
+}
+
+.friendlist .ingame ._3h-QRJGxnVOIExtHD1R0f2 {
+  border-color: var(--moonlight-ingame) !important;
+}
+
+.friendlist .offline ._3h-QRJGxnVOIExtHD1R0f2 {
+  border-color: var(--moonlight-fg-inactive) !important;
+}
+
+.friendlist .online .nOdcT-MoOaXGePXLyPe0H,
+.friendlist .online .playerName,
+.ChatSpeaker .online .speakerName {
+  color: var(--moonlight-link) !important;
+}
+
+.friendlist .awayOrSnooze .nOdcT-MoOaXGePXLyPe0H,
+.friendlist .awayOrSnooze .playerName,
+.ChatSpeaker .awayOrSnooze .speakerName {
+  color: var(--moonlight-warning) !important;
+}
+
+.friendlist .ingame .nOdcT-MoOaXGePXLyPe0H,
+.friendlist .ingame .playerName,
+.ChatSpeaker .ingame .speakerName {
+  color: var(--moonlight-ingame) !important;
+}
+
+.friendlist .offline .nOdcT-MoOaXGePXLyPe0H,
+.friendlist .offline .playerName,
+.friendlist ._2Ri005Wg_uXDTa71kdRbcN,
+.ChatSpeaker .speakerTimeStamp,
+.FriendChatTimeStamp {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+.friendlist .friendlistListContainer .groupName,
+.friendlist .chatRoomListContainer .ChatRoomList .chatRoomName,
+.msg._3qYm9oxf8MdyvQDJgbfCrF .msgText {
+  color: var(--moonlight-fg-primary) !important;
+}
+
+.friendlist .quickAccessFriends .favoriteElement:has(.ChatUnreadMessageIndicator),
+.friendlist .friendlistListContainer .unreadFriend .friend {
+  background-color: var(--moonlight-selection) !important;
+}
+
+.msg.timeDivision .preHorizDivider {
+  background-color: var(--moonlight-fg-low) !important;
+}

@@ -1,0 +1,582 @@
+@import url("common.css");
+@import url("client-colors.generated.css");
+
+/* Main window and navigation */
+html,
+body.DesktopUI,
+body.DesktopUI [class*="steamdesktop_InitContainer_"],
+body.DesktopUI [class*="steamdesktop_ContentFrame_"] {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="steamdesktop_TopBar_"],
+body.DesktopUI [class*="steamdesktop_SuperNavBar_"],
+body.DesktopUI [class*="supernav_SuperNav_"],
+body.DesktopUI [class*="supernav_SuperNavMenu_"] {
+  background-color: var(--moonlight-bg-secondary) !important;
+  background-image: linear-gradient(var(--moonlight-bg-secondary), var(--moonlight-bg-secondary)) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-muted) !important;
+}
+
+body.DesktopUI [class*="supernav_MenuButton_"] {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI [class*="supernav_MenuButton_"]:hover,
+body.DesktopUI [class*="supernav_Selected_"] {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="steamdesktop_TopBar_"] svg,
+body.DesktopUI [class*="steamdesktop_SuperNavBar_"] svg,
+body.DesktopUI [class*="supernav_SuperNav_"] svg {
+  fill: currentColor !important;
+  stroke: currentColor !important;
+}
+
+/* Library canvas and sidebar */
+body.DesktopUI [class*="library_Container_"],
+body.DesktopUI [class*="library_AppDetailsMain_"],
+body.DesktopUI [class*="libraryhome_Container_"],
+body.DesktopUI [class*="libraryhome_LibraryHome_"],
+body.DesktopUI [class*="appdetails_Container_"],
+body.DesktopUI [class*="appdetailsoverview_Container_"] {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="gamelistbar_Container_"],
+body.DesktopUI [class*="gamelist_Container_"],
+body.DesktopUI [class*="library_LibraryWindowDivider_"] {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI [class*="gamelistbar_GameListHomeAndSearch_"],
+body.DesktopUI [class*="gamelistsearchbar_Container_"],
+body.DesktopUI [class*="gamelistdropdown_Bar_"],
+body.DesktopUI [class*="gamelistdropdown_DropDown_"],
+body.DesktopUI [class*="gamelistdropdown_DropDownItems_"],
+body.DesktopUI [class*="gamelistsearchbar_AdvancedSearchPane_"] {
+  background-color: var(--moonlight-bg-dark) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="gamelistsearchbar_SearchInput_"],
+body.DesktopUI [class*="gamelistsearchbar_SearchFilterInput_"] {
+  background-color: transparent !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="gamelistsearchbar_SearchInput_"]::placeholder,
+body.DesktopUI [class*="gamelistsearchbar_SearchFilterInput_"]::placeholder {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI [class*="gamelistbar_HomeBox_"]:hover,
+body.DesktopUI [class*="gamelistbar_CollectionsButton_"]:hover,
+body.DesktopUI [class*="gamelistdropdown_DropDown_"]:hover,
+body.DesktopUI [class*="gamelistdropdown_Active_"] {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="gamelistentry_Container_"],
+body.DesktopUI [class*="gamelistsectionheader_Container_"] {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI [class*="gamelistentry_Installed_"],
+body.DesktopUI [class*="gamelistsectionheader_SectionName_"] {
+  color: var(--moonlight-fg-muted) !important;
+}
+
+body.DesktopUI [class*="gamelistentry_Uninstalled_"],
+body.DesktopUI [class*="gamelistsectionheader_SectionCount_"] {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI [class*="gamelistentry_GameListEntryContainer_"]:hover,
+body.DesktopUI [class*="gamelistsectionheader_Container_"]:hover,
+body.DesktopUI [class*="gamelistentry_HasContextMenuOpen_"],
+body.DesktopUI [class*="gamelistsectionheader_HasContextMenuOpen_"] {
+  background-color: var(--moonlight-bg-primary) !important;
+  background-image: linear-gradient(var(--moonlight-bg-primary), var(--moonlight-bg-primary)) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="gamelistentry_Selected_"],
+body.DesktopUI [class*="gamelistsectionheader_Selected_"] {
+  background-color: var(--moonlight-bg-elevated) !important;
+  background-image: linear-gradient(var(--moonlight-bg-elevated), var(--moonlight-bg-elevated)) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+body.DesktopUI [class*="gamelistentry_Updating_"],
+body.DesktopUI [class*="gamelistentry_Synchronizing_"],
+body.DesktopUI [class*="gamelistentry_DownloadProgress_"] {
+  color: var(--moonlight-accent) !important;
+}
+
+body.DesktopUI [class*="gamelistentry_Running_"],
+body.DesktopUI [class*="gamelistentry_FriendIsPlaying_"] {
+  color: var(--moonlight-success) !important;
+}
+
+body.DesktopUI [class*="gamelistentry_CloudError_"],
+body.DesktopUI [class*="gamelistentry_CloudOutOfDate_"] {
+  color: var(--moonlight-warning) !important;
+}
+
+body.DesktopUI [class*="gamelistentry_DownloadProgressSVG_"] circle {
+  stroke: var(--moonlight-accent) !important;
+}
+
+/* Library home */
+body.DesktopUI [class*="libraryhome_UpdatesContainer_"],
+body.DesktopUI [class*="libraryhomenewupdates_EventSummaryContainer_"],
+body.DesktopUI [class*="libraryhomeshowcases_Showcase_"],
+body.DesktopUI [class*="appportrait_RecentGameFooter_"],
+body.DesktopUI [class*="appportraithover_AppPortraitHover_"] {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="libraryhomenewupdates_EventSummaryContainer_"]:hover,
+body.DesktopUI [class*="appportrait_LibraryItemBox_"]:hover,
+body.DesktopUI [class*="libraryhomeshowcases_ShowcaseHeader_"]:hover {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-accent) !important;
+}
+
+body.DesktopUI [class*="libraryhomenewupdates_GameName_"],
+body.DesktopUI [class*="libraryhomenewupdates_PartnerEventRowCapsule_TextTitle_"],
+body.DesktopUI [class*="appportrait_Header_"],
+body.DesktopUI [class*="appportraithover_AppTitle_"] {
+  color: var(--moonlight-fg-bright) !important;
+}
+
+body.DesktopUI [class*="libraryhomenewupdates_EventTime_"],
+body.DesktopUI [class*="appportraithover_PlaytimeDetails_"],
+body.DesktopUI [class*="appportrait_Message_"] {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI [class*="libraryhomeshowcases_PageButtons_"],
+body.DesktopUI [class*="pageablecontainer_PageClickContainer_"],
+body.DesktopUI [class*="smartscrollcontainer_ScrollToTopButton_"] {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="libraryhomeshowcases_PageButtons_"]:hover,
+body.DesktopUI [class*="pageablecontainer_PageClickContainer_"]:hover,
+body.DesktopUI [class*="smartscrollcontainer_ScrollToTopButton_"]:hover {
+  background-color: var(--moonlight-action) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+/* Game detail page; artwork remains untouched. */
+body.DesktopUI [class*="appdetailsplaysection_PlayBar_"],
+body.DesktopUI [class*="appdetailsplaysection_InnerContainer_"],
+body.DesktopUI [class*="appdetailsplaysection_ActionSection_"],
+body.DesktopUI [class*="appdetailssection_AppDetailsSectionContainer_"],
+body.DesktopUI [class*="appdetailssection_Body_"],
+body.DesktopUI [class*="appdetailsprimarylinkssection_LinksSectionBody_"],
+body.DesktopUI [class*="appdetailsgameinfopanel_Container_"] {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="appdetailssectionheader_SectionHeader_"],
+body.DesktopUI [class*="appdetailssectionheader_LabelText_"],
+body.DesktopUI [class*="appdetailsplaysection_PlayBarGameName_"],
+body.DesktopUI [class*="appdetailsachievementssection_Name_"] {
+  color: var(--moonlight-fg-bright) !important;
+}
+
+body.DesktopUI [class*="appdetailsplaysection_PlayBarLabel_"],
+body.DesktopUI [class*="appdetailsplaysection_PlayBarDetailLabel_"],
+body.DesktopUI [class*="appdetailsreviewsection_PlayedForTime_"],
+body.DesktopUI [class*="appdetailsachievementssection_Desc_"],
+body.DesktopUI [class*="appdetailsscreenshotssection_InstructionText_"] {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI [class*="appdetailsbutton_AppDetailsButton_"],
+body.DesktopUI [class*="appdetailsplaysection_MenuButton_"],
+body.DesktopUI [class*="appdetailsactivitysection_FetchMoreContainer_"],
+body.DesktopUI [class*="appdetailscommunityfeed_LoadContentButton_"] {
+  background-color: var(--moonlight-bg-elevated) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="appdetailsbutton_AppDetailsButton_"]:hover,
+body.DesktopUI [class*="appdetailsplaysection_MenuButton_"]:hover,
+body.DesktopUI [class*="appdetailsactivitysection_FetchMoreContainer_"]:hover,
+body.DesktopUI [class*="appdetailscommunityfeed_LoadContentButton_"]:hover {
+  background-color: var(--moonlight-action) !important;
+  border-color: var(--moonlight-accent) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+body.DesktopUI [class*="appdetailsplaysection_DetailsProgressContainer_"],
+body.DesktopUI [class*="appdetailsachievementssection_AchievementProgress_"] {
+  background-color: var(--moonlight-bg-deepest) !important;
+}
+
+body.DesktopUI [class*="appdetailsplaysection_DetailsProgressBar_"],
+body.DesktopUI [class*="appdetailsplaysection_DetailsProgressBar_"] > * {
+  background-color: var(--moonlight-accent) !important;
+}
+
+body.DesktopUI [class*="appdetailsachievementssection_AchievementProgress_"] > *,
+body.DesktopUI [class*="achievementiconbase_IconGlow_"] {
+  background-color: var(--moonlight-purple) !important;
+  border-color: var(--moonlight-purple) !important;
+  color: var(--moonlight-purple) !important;
+  fill: var(--moonlight-purple) !important;
+}
+
+body.DesktopUI [class*="appportrait_ComingSoonBanner_"] {
+  background-color: var(--moonlight-warning) !important;
+  color: var(--moonlight-bg-deepest) !important;
+}
+
+body.DesktopUI [class*="appportrait_ClassAllAchieved_"],
+body.DesktopUI [class*="writereview_Up_"] {
+  color: var(--moonlight-success) !important;
+}
+
+body.DesktopUI [class*="writereview_Down_"] {
+  color: var(--moonlight-error) !important;
+}
+
+body.DesktopUI [class*="steamtemplates_NewIndicator_"] {
+  background-color: var(--moonlight-pink) !important;
+  color: var(--moonlight-bg-deepest) !important;
+}
+
+body.DesktopUI [class*="appdetailsplaysection_CloudStatusSyncFail_"] {
+  color: var(--moonlight-error) !important;
+}
+
+/* Downloads and collections */
+body.DesktopUI [class*="downloads_"],
+body.DesktopUI [class*="download_"],
+body.DesktopUI [class*="collections_Container_"],
+body.DesktopUI [class*="collectionview_Container_"] {
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI [class*="downloads_Section_"],
+body.DesktopUI [class*="downloads_Item_"],
+body.DesktopUI [class*="download_Section_"],
+body.DesktopUI [class*="download_Item_"] {
+  background-color: var(--moonlight-bg-secondary) !important;
+}
+
+body.DesktopUI [class*="downloads_Item_"]:hover,
+body.DesktopUI [class*="download_Item_"]:hover {
+  background-color: var(--moonlight-bg-elevated) !important;
+}
+
+body.DesktopUI [class*="downloads_ProgressBar_"],
+body.DesktopUI [class*="download_ProgressBar_"] {
+  background-color: var(--moonlight-action) !important;
+}
+
+/* Common status colors */
+body.DesktopUI [class*="Error_"],
+body.DesktopUI [class*="Failed_"],
+body.DesktopUI [class*="CloudError_"] {
+  color: var(--moonlight-error) !important;
+}
+
+body.DesktopUI [class*="Warning_"],
+body.DesktopUI [class*="CloudOutOfDate_"] {
+  color: var(--moonlight-warning) !important;
+}
+
+body.DesktopUI [class*="Success_"],
+body.DesktopUI [class*="Running_"] {
+  color: var(--moonlight-success) !important;
+}
+
+/*
+ * Production Steam hash fallbacks, verified against the July 2026 client.
+ * These duplicate the semantic rules above without changing layout.
+ */
+body.DesktopUI ._1ENHEsrSLcTRtPQFl1F-wL,
+body.DesktopUI ._1rDh5rXSFZJOqCa4UpnI4z,
+body.DesktopUI ._2gSXCB6PbOlMxslr8hm6dm,
+body.DesktopUI .u1xD3KJEgksF_J_5TLZzO,
+body.DesktopUI ._2sNr7PFYcJZWNkEMCDVVPR,
+body.DesktopUI ._3FmxxjyWNHU1PrBGnBe6tm._2l416KfEtI4CL0mCUEmOBw,
+body.DesktopUI ._1bq4x9pa4-9RLY-dXWUZTp {
+  background-color: var(--moonlight-bg-primary) !important;
+  background-image: linear-gradient(var(--moonlight-bg-primary), var(--moonlight-bg-primary)) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI ._3Z7VQ1IMk4E3HsHvrkLNgo,
+body.DesktopUI ._1bGewp3tfzqAF6fVTFFUOz .UkR3sY319PuaUNuUWks2K,
+body.DesktopUI ._3cykd-VfN_xBxf3Qxriccm {
+  background-color: var(--moonlight-bg-secondary) !important;
+  background-image: linear-gradient(var(--moonlight-bg-secondary), var(--moonlight-bg-secondary)) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-muted) !important;
+}
+
+body.DesktopUI ._1Ky59qmywxOUtNcI1cgmkX,
+body.DesktopUI ._7AlhCx3XGzBeIrQaCneUD {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI ._1Ky59qmywxOUtNcI1cgmkX:hover,
+body.DesktopUI ._7AlhCx3XGzBeIrQaCneUD:hover,
+body.DesktopUI ._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI ._3x1HklzyDs4TEjACrRO2tB,
+body.DesktopUI ._1ijTaXJJA5YWl_fW2IxcaT {
+  background-color: var(--moonlight-bg-secondary) !important;
+  background-image: linear-gradient(var(--moonlight-bg-secondary), var(--moonlight-bg-secondary)) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI ._2TKEazUUS3TlniZfpc8OOe,
+body.DesktopUI ._20QAC4WMXm8qFE8waUT5oo,
+body.DesktopUI ._12vo5L1hsNGdao6_ssuirS,
+body.DesktopUI .vCCmYvn9yQ_V8CpKupllU,
+body.DesktopUI ._1ZS_xta5HMXzR8JgxDH6n7,
+body.DesktopUI .nC-pL16iUnIRcaj1UVnwq ._2tyaVs9BpqcW068aaOrO56 {
+  background-color: var(--moonlight-bg-dark) !important;
+  border-color: var(--moonlight-border) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI ._3pSPluBgf0NeR1kkCLWMhR,
+body.DesktopUI ._2PF_m-I5yte3WnQhpcz8RC,
+body.DesktopUI .uE7Pj4tb2n3_Bx4vjEX0a,
+body.DesktopUI ._3mzKdQXht__YHo6PX1LmB6,
+body.DesktopUI ._2sYIghGVXJr6tsQVvcryy8 {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-muted) !important;
+}
+
+body.DesktopUI ._3pSPluBgf0NeR1kkCLWMhR:hover,
+body.DesktopUI ._2PF_m-I5yte3WnQhpcz8RC:hover,
+body.DesktopUI .uE7Pj4tb2n3_Bx4vjEX0a:hover,
+body.DesktopUI ._3mzKdQXht__YHo6PX1LmB6:hover,
+body.DesktopUI ._2sYIghGVXJr6tsQVvcryy8:hover,
+body.DesktopUI ._2-O4ZG0KrnSrzISHBKctFQ:hover {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI ._2-O4ZG0KrnSrzISHBKctFQ._1UBpAXP408Ez_L_mXhW5Q9 {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+body.DesktopUI ._2-O4ZG0KrnSrzISHBKctFQ._2ws8DONH9fxQjPXEmRpujE {
+  color: var(--moonlight-fg-muted) !important;
+}
+
+body.DesktopUI ._3yD46y5pd3zOGR7CzKs0mC.online {
+  color: var(--moonlight-link) !important;
+}
+
+body.DesktopUI ._3yD46y5pd3zOGR7CzKs0mC.awayOrSnooze {
+  color: var(--moonlight-warning) !important;
+}
+
+body.DesktopUI ._3yD46y5pd3zOGR7CzKs0mC.ingame {
+  color: var(--moonlight-ingame) !important;
+}
+
+body.DesktopUI ._3yD46y5pd3zOGR7CzKs0mC.offline {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI ._2Szzh5sKyGgnLUR870zbDE,
+body.DesktopUI ._1TdaAqMFadi0UTqilrkelR {
+  background-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-muted) !important;
+}
+
+body.DesktopUI ._2Szzh5sKyGgnLUR870zbDE:hover,
+body.DesktopUI ._1TdaAqMFadi0UTqilrkelR:hover {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+body.DesktopUI ._276E6ijBpjMA2_iTxNhhjc {
+  background-color: var(--moonlight-action) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+body.DesktopUI ._276E6ijBpjMA2_iTxNhhjc:hover {
+  background-color: var(--moonlight-action-hover) !important;
+}
+
+body.DesktopUI ._17uEBe5Ri8TMsnfELvs8-N,
+body.DesktopUI ._3YO5BpDmZERh_G8kaWbaSJ,
+body.DesktopUI ._3_xMyCJAh_Dv99KgZ54P3j,
+body.DesktopUI ._3SkuN_ykQuWGF94fclHdhJ ._2aw5aUUo3lrK6wxJb4_ms5,
+body.DesktopUI ._2tC_c87MH67xQM7Y0pVyXm,
+body.DesktopUI ._3Y87YQY56ZCOqhgcZFaDc5,
+body.DesktopUI ._3-V8vjmrwuJM6Ws3tsjFJj > div,
+body.DesktopUI ._3LE-6w1ItIAB4CKJFCa3Od,
+body.DesktopUI ._1OMmVJHDgNwOt0Wqn0hrf9,
+body.DesktopUI ._2L6IIbLCMWUJcOhliUVqKb {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body.DesktopUI ._3YO5BpDmZERh_G8kaWbaSJ:hover,
+body.DesktopUI ._3_xMyCJAh_Dv99KgZ54P3j:hover,
+body.DesktopUI .lO1IF132jJ1gc9yz2HYvV ._3qDWQGB0rtwM3qpXTb11Q-:hover {
+  background-color: var(--moonlight-bg-elevated) !important;
+}
+
+body.DesktopUI ._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5,
+body.DesktopUI ._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX,
+body.DesktopUI ._2AzIX5kl9k6JnxLfR5H4kX._2q-gZ3XJzlvSGHSF-GvSmi {
+  background-color: var(--moonlight-action) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+body.DesktopUI ._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5:hover,
+body.DesktopUI ._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:hover,
+body.DesktopUI ._2AzIX5kl9k6JnxLfR5H4kX._2q-gZ3XJzlvSGHSF-GvSmi:hover {
+  background-color: var(--moonlight-action-hover) !important;
+}
+
+body.DesktopUI ._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:has(.SVGIcon_Play),
+body.DesktopUI ._1FnJ6dPuknQFQ2RTpKTI16:has(.SVGIcon_Play) ._2AzIX5kl9k6JnxLfR5H4kX {
+  background-color: var(--moonlight-success) !important;
+  color: var(--moonlight-bg-deepest) !important;
+}
+
+body.DesktopUI ._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:has(.SVGIcon_Trash),
+body.DesktopUI ._1FnJ6dPuknQFQ2RTpKTI16:has(.SVGIcon_Trash) ._2AzIX5kl9k6JnxLfR5H4kX {
+  background-color: var(--moonlight-error) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+body.DesktopUI ._1kCN0pAntrcGCSmcc-vYdk,
+body.DesktopUI ._2aeAnRfwltWfd9Hb9M_1uE .qX4kNo6O0M-mYntdErKSJ {
+  color: var(--moonlight-accent) !important;
+}
+
+body.DesktopUI ._1kCN0pAntrcGCSmcc-vYdk ._2Jkk-4RGWzhce22lSnA9Em {
+  fill: var(--moonlight-accent) !important;
+}
+
+/* Downloads */
+body.DesktopUI ._3KDkLoCR8OM8xfdQysKn9t,
+body.DesktopUI ._1bq4x9pa4-9RLY-dXWUZTp {
+  background-color: var(--moonlight-bg-primary) !important;
+}
+
+body.DesktopUI ._1VNuYHM6BPBOJspC6zPf5r {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+}
+
+body.DesktopUI ._1VNuYHM6BPBOJspC6zPf5r:hover,
+body.DesktopUI ._1VNuYHM6BPBOJspC6zPf5r.IbePLaw-vSvhG1GTenYFg {
+  background-color: var(--moonlight-bg-elevated) !important;
+}
+
+body.DesktopUI ._1BxZDLT8KveuJzn-1q4NTP .OS07NfYlp6v-Eh5oQ7dwn,
+body.DesktopUI .Ayu--dDVVaKmP2gNYPAQ0 ._33jqEbo2sBXJZ08w9BkdEM svg {
+  color: var(--moonlight-accent) !important;
+}
+
+body.DesktopUI ._1SyggnJY6qbRSmbZpkK3-H ._1vMU1vG5ZtLihr3mfXUymR {
+  background-color: var(--moonlight-bg-deepest) !important;
+}
+
+body.DesktopUI ._1SyggnJY6qbRSmbZpkK3-H ._1vMU1vG5ZtLihr3mfXUymR._2mLZnQr2HzWQ1K8D8xouc- div {
+  background-color: var(--moonlight-accent) !important;
+}
+
+/* Settings, properties, and other paged dialogs */
+body ._3I6h_oySuLmmLY9TjIKT9s,
+body ._2sssIwe0duyIrFvat2oXzH,
+body .CFTLX2wIKOK3hNV-fS7_V,
+html.client_chat_frame ._2VY6HOZXxO2AsBaLssl0Uy,
+body .DialogContent_InnerWidth {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body .RTicBCbDcEGkjsbmWzA8C,
+body ._2kwFFHckg8jvnwJfg9-la8,
+body .xSTLmzylFJdIfak7ZdhuA,
+body ._18QCu-7MTzd51UpVbYysDy {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+  color: var(--moonlight-fg-muted) !important;
+}
+
+body ._1-vlriAtKYDViAEunue4VO {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body ._1-vlriAtKYDViAEunue4VO:hover {
+  background-color: var(--moonlight-bg-primary) !important;
+  color: var(--moonlight-fg-primary) !important;
+}
+
+body ._1-vlriAtKYDViAEunue4VO._2DpXjzK3WWsOtUWUrcuOG7 {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+body .DialogBody > .Panel,
+body .DialogBody .DialogControlsSection > .Panel {
+  background-color: var(--moonlight-bg-secondary) !important;
+  border-color: var(--moonlight-bg-dark) !important;
+}
+
+/* Menus */
+body.DesktopUI .PP7LM0Ow1K5qkR8WElLpt {
+  background-color: var(--moonlight-bg-dark) !important;
+  border-color: var(--moonlight-border) !important;
+}
+
+body.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI,
+body.DesktopUI ._1BAKXmqQdWRWmWX9_CbhuY {
+  color: var(--moonlight-fg-inactive) !important;
+}
+
+body.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI:hover,
+body.DesktopUI ._1BAKXmqQdWRWmWX9_CbhuY:hover,
+body.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK {
+  background-color: var(--moonlight-bg-elevated) !important;
+  color: var(--moonlight-fg-selection) !important;
+}
+
+body.DesktopUI ._2jXHP0742MyApMUVUM8IFn._21GPYlKBCLsHQpTsHw_RL_,
+body.DesktopUI .WUOrULWKkGLl3ZUQdDXg8,
+body.DesktopUI .IjIBR_wDDi2N77Oz4KAT4,
+body.DesktopUI ._2kvdTEDgtIT7T9wZIzanom {
+  background-color: var(--moonlight-bg-elevated) !important;
+}

@@ -1,0 +1,174 @@
+/*
+ * Moonlight for Heroic Games Launcher
+ *
+ * A Heroic adaptation of Atomiks' Moonlight VS Code theme:
+ * https://github.com/atomiks/moonlight-vscode-theme
+ *
+ * The file name is intentional. Heroic converts `moonlight.css` into the
+ * `body.moonlight` selector used below.
+ */
+
+body.moonlight {
+  color-scheme: dark;
+
+  /* Canonical Moonlight surface hierarchy */
+  --background-darker: #131421;
+  --background-darker-80: #131421cc;
+  --background: #1e2030;
+  --background-secondary: #2f334d;
+  --background-lighter: #2f334d;
+  --background-hover: #2f334d;
+  --body-background: #222436;
+  --current-background: var(--body-background);
+  --input-background: #191a2a;
+  --search-bar-background: #191a2a;
+  --search-bar-border: #2f334d;
+  --modal-background: #1e2030;
+  --modal-backdrop: #131421cc;
+  --modal-border: #2f334d;
+  --border-color: #2f334d;
+  --divider: #191a2a;
+  --icons-background: #191a2a;
+
+  /* Moonlight's neutral scale, including variables used directly by Heroic */
+  --neutral-01: #131421;
+  --neutral-02: #191a2a;
+  --neutral-03: #2f334d;
+  --neutral-04: #444a73;
+  --neutral-05: #828bb8;
+  --neutral-06: #b4c2f0;
+  --neutral-07: #c8d3f5;
+  --neutral-08: #ffffff;
+  --base-06: #979bb6;
+  --eighty-percent-black: #131421cc;
+  --sixty-percent-black: #13142199;
+
+  /* Text hierarchy */
+  --brand-text-01: #c8d3f5;
+  --brand-text-02: #b4c2f0;
+  --brand-text-03: #a9b8e8;
+  --brand-text-04: #d5def8;
+  --brand-text-05: #828bb8;
+  --text-primary: #c8d3f5;
+  --text-default: #c8d3f5;
+  --text-title: #ffffff;
+  --text-secondary: #b4c2f0;
+  --text-muted: #828bb8;
+  --text-tertiary: #ffffff;
+  --text-quartenary: #444a73;
+  --text-hover: #78dbff;
+  --text-gametitle: #ffffff;
+  --text-danger: #ff5370;
+  --text-warning: #ffc777;
+  --text-log: #f8b576;
+  --text-pause-cancel: #b4f9f8;
+
+  /* Brand and interactive accents */
+  --brand-primary: #3b63cf;
+  --brand-primary-hover: #3d6fe0;
+  --brand-secondary: #af9fff;
+  --brand-secondary-hover: #c4a2ff;
+  --primary: #3b63cf;
+  --primary-hover: #3d6fe0;
+  --primary-active: #7cafff;
+  --secondary: #af9fff;
+  --secondary-hover: #535b8a;
+  --secondary-active: #828bb8;
+  --accent: #7cafff;
+  --accent-02: #444a735b;
+  --accent-overlay: #78dbff;
+  --link-highlight: #60bdff;
+
+  /* Buttons */
+  --primary-button: #3b63cf;
+  --primary-button-hover: #3d6fe0;
+  --secondary-button: #444a73;
+  --secondary-button-overlay: #535b8a;
+  --tertiary-button: #ffc777;
+  --tertiary-button-overlay: #f8b576;
+  --play-button: #3b63cf;
+  --install-button: #7cafff;
+  --install-button-hover: #a3c6ff;
+  --download-button: #60bdff;
+  --download-button-overlay: #78dbff;
+  --success-button: #7af8ca;
+  --cancel-button: #c53b53;
+  --cancel-button-overlay: #ff5370;
+  --stop-button: #c53b53;
+  --button-stroke: #b4f9f8;
+  --disabled-button: #2f334d;
+  --disabled-button-overlay: #444a73;
+
+  /* Sidebar */
+  --navbar-background: #1e2030;
+  --sidebar-background: #1e2030;
+  --navbar-active-background: #2f334d;
+  --navbar-inactive: #828bb8;
+  --navbar-active: #ffffff;
+  --navbar-accent: #b4c2f0;
+  --sidebar-divider-color: #191a2a;
+
+  /* Semantic and validation colors */
+  --status-default: #979bb6;
+  --status-default-hover: #b4c2f0;
+  --status-success: #7af8ca;
+  --status-success-hover: #a6fddd;
+  --status-warning: #ffc777;
+  --status-warning-hover: #f8b576;
+  --status-danger: #ff5370;
+  --status-danger-hover: #ff757f;
+  --status-info: #60bdff;
+  --status-info-hover: #78dbff;
+  --status-denied: #979bb6;
+  --success: #7af8ca;
+  --success-hover: #a6fddd;
+  --warning: #ffc777;
+  --danger: #ff5370;
+  --danger-hover: #ff757f;
+  --danger-rgb: 255, 83, 112;
+
+  /* Anti-cheat status labels */
+  --anticheat-denied: #ff5370;
+  --anticheat-broken: #ffc777;
+  --anticheat-running: #60bdff;
+  --anticheat-supported: #7af8ca;
+  --anticheat-planned: #af9fff;
+  --anticheat-unknown: #979bb6;
+
+  /* Cards, overlays, window chrome, and controller UI */
+  --gamecard-title-color: #131421e6;
+  --gradient-gamecard: var(--gamecard-title-color);
+  --gradient-body-background: #222436;
+  --gradient-01: #7cafff;
+  --gradient-02: #60bdff;
+  --titlebar-color: #1e2030;
+  --titlebar-symbol-color: #b4c2f0;
+  --controller-hints-background: #191a2ae6;
+  --osk-background: #131421;
+  --osk-button-background: #191a2a;
+  --osk-button-border: #2f334d;
+  --icon-disabled: #444a73;
+  --icon-disabled-overlay: #828bb8;
+  --action-icon: #b4c2f0;
+  --action-icon-hover: #ffffff;
+  --action-icon-active: #7cafff;
+
+  /* Onboarding tour */
+  --tour-popup-background: #191a2a;
+  --tour-bullet-active: #7cafff;
+  --tour-bullet-inactive: #444a73;
+  --tour-popup-title: #ffffff;
+  --tour-popup-skip-color: #828bb8;
+  --tour-popup-skip-color-hover: #c8d3f5;
+}
+
+/* Moonlight uses dark text only on its bright semantic buttons. */
+body.moonlight .button.is-success,
+body.moonlight .button.is-tertiary {
+  color: #131421;
+}
+
+body.moonlight ::selection {
+  color: #ffffff;
+  background: #2f334d;
+}
